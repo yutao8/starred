@@ -6,16 +6,16 @@
         "name": "dsh-our-free-model",
         "html_url": "https:\/\/github.com\/Ebony-Vinyl\/dsh-our-free-model",
         "language": "JavaScript",
-        "description": "围绕免费模型的使用与接入，整理可参考的部署、调用或体验方案，适合希望低成本试用模型能力、了解相关配置流程的开发者用于学习、测试或二次开发。由于仓库公开信息有限，具体支持的模型、接口和运行方式应以文档与代码为准，通常可作为快速上手和验证想法的起点。"
+        "description": "面向希望低成本试用大模型能力的开发者，该仓库围绕免费模型这一主题，提供可参考的配置与调用示例；仓库名中的 dsh 通常被理解为与 DeepSeek 系列模型相关的缩写。因此，它主要用于演示如何接入免费或限时免费的模型服务，并完成基础对话、推理等任务，适合个人学习、原型验证和教学演示等场景，帮助用户在不投入额外费用的情况下快速验证想法。由于仓库未提供更详细的说明，具体支持范围与使用方式建议以实际文件内容为准。"
     },
     "summary": {
         "initial_stars": 64402,
-        "current_stars": 89525,
-        "star_diff": 25123,
-        "growth_rate": 39.01,
+        "current_stars": 89917,
+        "star_diff": 25515,
+        "growth_rate": 39.62,
         "first_seen": "2026-11-07 14:00",
-        "last_seen": "2026-11-28 18:00",
-        "data_points_count": 85
+        "last_seen": "2026-11-29 12:00",
+        "data_points_count": 86
     },
     "history": [
         {
@@ -612,6 +612,13 @@
             "stars": 89525,
             "forks": 2534,
             "file": "data\/dist\/2026112818\/starList.public.json"
+        },
+        {
+            "date": "2026-11-29 12:00",
+            "timestamp": 1795924800,
+            "stars": 89917,
+            "forks": 2549,
+            "file": "data\/dist\/2026112912\/starList.public.json"
         }
     ]
 }

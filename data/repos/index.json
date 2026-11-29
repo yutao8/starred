@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-11-29 06:00:19",
+    "updated_at": "2026-11-29 12:00:23",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -754,7 +754,8 @@
         "2026112812": true,
         "2026112818": true,
         "2026112900": true,
-        "2026112906": true
+        "2026112906": true,
+        "2026112912": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7266,7 +7267,10 @@
         "809078231": 809078231,
         "havenicec\/google-qr-sms-helper": 1434244891,
         "google-qr-sms-helper": 1434244891,
-        "1434244891": 1434244891
+        "1434244891": 1434244891,
+        "togg53192-cmd\/jailbreaks": 1273646780,
+        "jailbreaks": 1273646780,
+        "1273646780": 1273646780
     },
     "repos_meta": {
         "13491895": {
@@ -18088,7 +18092,12 @@
             "id": 1434244891,
             "full_name": "havenicec\/google-qr-sms-helper",
             "file": "data\/repos\/1434244891.json"
+        },
+        "1273646780": {
+            "id": 1273646780,
+            "full_name": "togg53192-cmd\/jailbreaks",
+            "file": "data\/repos\/1273646780.json"
         }
     },
-    "snapshot_count": 753
+    "snapshot_count": 754
 }
