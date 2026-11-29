@@ -12,7 +12,7 @@
 | 📦 **收录仓库总量** | **2,122+** 个 | 涵盖 AI/LLM、后端开发、系统工具、前端框架等多领域 |
 | 🌐 **覆盖编程语言** | **57** 种 | Python、TypeScript、Go、Rust、JavaScript、PHP 等 |
 | 🤖 **AI 中文解析** | **100%** 覆盖 | 大模型深度提炼核心定位、功能亮点与实战应用场景 |
-| 🕒 **最后更新时间** | **2026-11-29 18:00:21** | 自动同步最新 Star 列表与历史快照 |
+| 🕒 **最后更新时间** | **2026-11-30 00:00:19** | 自动同步最新 Star 列表与历史快照 |
 
 ---
 
@@ -21,7 +21,7 @@
 - [**🚀 趋势分析报告 (Markdown)**](data/trend.md) — 7天增量/增长率/综合热度等多维排行榜
 - [**📊 趋势排行可视化看板 (trend.html)**](trend.html) — 交互式趋势看板与历史快照浏览器
 - [**📈 单项目历史折线图 (history.html)**](history.html) — 基于 ECharts 的项目 Star & Fork 增长轨迹走势
-- [**📚 查看全量仓库清单 (ALL.md)**](data/dist/2026112918/ALL.md) — 完整仓库归档与离线索引
+- [**📚 查看全量仓库清单 (ALL.md)**](data/dist/2026113000/ALL.md) — 完整仓库归档与离线索引
 - [**📖 部署与配置文档 (DEPLOY.md)**](DEPLOY.md) — 本地运行与 GitHub Actions 自动化配置
 - [**🔌 History API 接口文档 (HISTORY_API.md)**](HISTORY_API.md) — 开放 JSON API 格式规范
 
@@ -34,30 +34,30 @@
 ### 1. 综合热度 Top 5
 | # | 仓库 | 语言 | 当前 ★ | 7天增量 | 增长率 | 核心简介 |
 |:-:|:---|:---:|-------:|-------:|-------:|:---|
-| 1 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 7,707 | **+2,931** | +61.3693% | 辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用… |
-| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 83,322 | **+12,981** | +18.4544% | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希… |
-| 3 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `JavaScript` | 3,022 | **+1,203** | +66.1352% | 面向 Antigravity2 的中文本地化项目，主要用于整理并提供中文… |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | `TypeScript` | 482,652 | **+9,384** | +1.9828% | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人… |
-| 5 | [jub0t/Concat](https://github.com/jub0t/Concat) | `Rust` | 23,045 | **+3,528** | +18.0765% | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务… |
+| 1 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 7,801 | **+3,025** | +63.3375% | 辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用… |
+| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 83,574 | **+13,233** | +18.8126% | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希… |
+| 3 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `JavaScript` | 3,042 | **+1,223** | +67.2347% | 面向 Antigravity2 的中文本地化项目，主要用于整理并提供中文… |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | `TypeScript` | 482,980 | **+9,712** | +2.0521% | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人… |
+| 5 | [jub0t/Concat](https://github.com/jub0t/Concat) | `Rust` | 23,171 | **+3,654** | +18.7221% | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务… |
 
 ### 2. 增速黑马 Top 5（≥500 ★）
 | # | 仓库 | 语言 | 当前 ★ | 增长率 | 7天增量 | 日均新增 |
 |:-:|:---|:---:|-------:|-------:|-------:|-------:|
-| 1 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `JavaScript` | 3,022 | **+66.1352%** | +1,203 | +171.86 ★/天 |
-| 2 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 7,707 | **+61.3693%** | +2,931 | +586.2 ★/天 |
-| 3 | [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | `Rust` | 1,936 | **+34.072%** | +492 | +70.29 ★/天 |
-| 4 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 83,322 | **+18.4544%** | +12,981 | +1854.43 ★/天 |
-| 5 | [jub0t/Concat](https://github.com/jub0t/Concat) | `Rust` | 23,045 | **+18.0765%** | +3,528 | +504 ★/天 |
+| 1 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `JavaScript` | 3,042 | **+67.2347%** | +1,223 | +168.69 ★/天 |
+| 2 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 7,801 | **+63.3375%** | +3,025 | +576.19 ★/天 |
+| 3 | [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | `Rust` | 1,951 | **+35.1108%** | +507 | +69.93 ★/天 |
+| 4 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 83,574 | **+18.8126%** | +13,233 | +1825.24 ★/天 |
+| 5 | [jub0t/Concat](https://github.com/jub0t/Concat) | `Rust` | 23,171 | **+18.7221%** | +3,654 | +504 ★/天 |
 
 ### 3. 主流语言生态增长格局
 | # | 编程语言 | 收录仓库数 | Star 资产总量 | 7天总增量 | Fork 总增量 | 日均增/库 |
 |:-:|:---|-------:|-----------:|----------:|----------:|----------:|
-| 1 | **TypeScript** | 174 | 5,524,995 | **+49,033 ★** | +7,244 | +40.25 ★ |
-| 2 | **JavaScript** | 155 | 2,367,155 | **+22,188 ★** | +3,252 | +21.54 ★ |
-| 3 | **Python** | 151 | 4,498,031 | **+18,673 ★** | +2,960 | +17.64 ★ |
-| 4 | **Rust** | 33 | 1,343,070 | **+12,151 ★** | +1,471 | +52.59 ★ |
-| 5 | **Go** | 97 | 2,013,116 | **+9,478 ★** | +1,371 | +13.96 ★ |
-| 6 | **Shell** | 60 | 1,175,820 | **+5,964 ★** | +366 | +14.18 ★ |
+| 1 | **TypeScript** | 175 | 5,538,167 | **+50,585 ★** | +7,503 | +39.85 ★ |
+| 2 | **JavaScript** | 155 | 2,361,707 | **+22,966 ★** | +3,398 | +21.47 ★ |
+| 3 | **Python** | 150 | 4,538,322 | **+19,428 ★** | +3,078 | +17.85 ★ |
+| 4 | **Rust** | 34 | 1,345,163 | **+12,572 ★** | +1,531 | +50.99 ★ |
+| 5 | **Go** | 95 | 2,012,166 | **+9,868 ★** | +1,424 | +14.33 ★ |
+| 6 | **Shell** | 60 | 1,176,097 | **+6,241 ★** | +395 | +14.33 ★ |
 
 ---
 
@@ -82,23 +82,23 @@
 
 | 编程语言 | 收录数量 | 完整分类列表 |
 | :--- | :---: | :--- |
-| **JavaScript** | 317 个仓库 | [查看全部 JavaScript 项目 →](data/dist/2026112918/LANG_JavaScript.md) |
-| **PHP** | 286 个仓库 | [查看全部 PHP 项目 →](data/dist/2026112918/LANG_PHP.md) |
-| **Python** | 260 个仓库 | [查看全部 Python 项目 →](data/dist/2026112918/LANG_Python.md) |
-| **TypeScript** | 235 个仓库 | [查看全部 TypeScript 项目 →](data/dist/2026112918/LANG_TypeScript.md) |
-| **NaN** | 176 个仓库 | [查看全部 NaN 项目 →](data/dist/2026112918/LANG_NaN.md) |
-| **Go** | 143 个仓库 | [查看全部 Go 项目 →](data/dist/2026112918/LANG_Go.md) |
-| **Shell** | 92 个仓库 | [查看全部 Shell 项目 →](data/dist/2026112918/LANG_Shell.md) |
-| **Java** | 78 个仓库 | [查看全部 Java 项目 →](data/dist/2026112918/LANG_Java.md) |
-| **C** | 74 个仓库 | [查看全部 C 项目 →](data/dist/2026112918/LANG_C.md) |
-| **C#** | 68 个仓库 | [查看全部 C# 项目 →](data/dist/2026112918/LANG_C_.md) |
-| **C++** | 64 个仓库 | [查看全部 C++ 项目 →](data/dist/2026112918/LANG_C__.md) |
-| **HTML** | 61 个仓库 | [查看全部 HTML 项目 →](data/dist/2026112918/LANG_HTML.md) |
-| **Vue** | 44 个仓库 | [查看全部 Vue 项目 →](data/dist/2026112918/LANG_Vue.md) |
-| **Kotlin** | 42 个仓库 | [查看全部 Kotlin 项目 →](data/dist/2026112918/LANG_Kotlin.md) |
-| **Rust** | 41 个仓库 | [查看全部 Rust 项目 →](data/dist/2026112918/LANG_Rust.md) |
+| **JavaScript** | 317 个仓库 | [查看全部 JavaScript 项目 →](data/dist/2026113000/LANG_JavaScript.md) |
+| **PHP** | 286 个仓库 | [查看全部 PHP 项目 →](data/dist/2026113000/LANG_PHP.md) |
+| **Python** | 260 个仓库 | [查看全部 Python 项目 →](data/dist/2026113000/LANG_Python.md) |
+| **TypeScript** | 235 个仓库 | [查看全部 TypeScript 项目 →](data/dist/2026113000/LANG_TypeScript.md) |
+| **NaN** | 176 个仓库 | [查看全部 NaN 项目 →](data/dist/2026113000/LANG_NaN.md) |
+| **Go** | 143 个仓库 | [查看全部 Go 项目 →](data/dist/2026113000/LANG_Go.md) |
+| **Shell** | 92 个仓库 | [查看全部 Shell 项目 →](data/dist/2026113000/LANG_Shell.md) |
+| **Java** | 78 个仓库 | [查看全部 Java 项目 →](data/dist/2026113000/LANG_Java.md) |
+| **C** | 74 个仓库 | [查看全部 C 项目 →](data/dist/2026113000/LANG_C.md) |
+| **C#** | 68 个仓库 | [查看全部 C# 项目 →](data/dist/2026113000/LANG_C_.md) |
+| **C++** | 64 个仓库 | [查看全部 C++ 项目 →](data/dist/2026113000/LANG_C__.md) |
+| **HTML** | 61 个仓库 | [查看全部 HTML 项目 →](data/dist/2026113000/LANG_HTML.md) |
+| **Vue** | 44 个仓库 | [查看全部 Vue 项目 →](data/dist/2026113000/LANG_Vue.md) |
+| **Kotlin** | 42 个仓库 | [查看全部 Kotlin 项目 →](data/dist/2026113000/LANG_Kotlin.md) |
+| **Rust** | 41 个仓库 | [查看全部 Rust 项目 →](data/dist/2026113000/LANG_Rust.md) |
 
-> 更多语言请查看 [**→ 所有仓库归档 (ALL.md)**](data/dist/2026112918/ALL.md)
+> 更多语言请查看 [**→ 所有仓库归档 (ALL.md)**](data/dist/2026113000/ALL.md)
 
 ---
 
@@ -106,13 +106,13 @@
 
 > 以下为知识库最新收录并完成 AI 解析的高价值开源项目：
 
-- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) ★23404  
+- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) ★23544  
   汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需以仓库实际文件为准。适合需要研究越狱机制、测试模型安全边界或复现相关配置的开发者与安全爱好者参考，使用时应留意平台版本兼容性与合规风险。
-- [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) ★7707 [`browser-automation`] [`chrome-extension`] [`google-auth`] [`manifest-v3`] [`sms-verification`]  
+- [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) ★7801 [`browser-automation`] [`chrome-extension`] [`google-auth`] [`manifest-v3`] [`sms-verification`]  
   辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用于自动化脚本、无图形界面的服务器或远程环境中完成扫码登录、接收并回填验证码，减少人工介入。适合账号自动化、测试环境登录、验证码中继等场景。具体支持的验证方式、配置方法与运行依赖需参考仓库说明与源码实现。
 - [MikeWang000000/n4](https://github.com/MikeWang000000/n4) ★209  
   n4 用于探测当前网络出口的 NAT 类型，可区分全锥形、受限锥形、端口受限锥形和对称 NAT，通常借助 STUN 服务与轻量脚本实现，无需编译安装即可在路由器、VPS 或普通主机上运行。它适合在上传、P2P 穿透、端口打洞等操作前先判断网络是否具备打洞条件，也便于排查不同网络环境下 IPv4 NAT 行为的差异。检测结果受所用 STUN 服务器与本地网络配置影响，一般建议多次测试，并结合实际打洞工具进一步验证可用性。
-- [7Sageer/sublink-worker](https://github.com/7Sageer/sublink-worker) ★5631 [`clash`] [`clash-meta`] [`cloudflare-workers`] [`mihomo`] [`singbox`] [`v2rayn`] [`v2rayng`] [`xray-core`]  
+- [7Sageer/sublink-worker](https://github.com/7Sageer/sublink-worker) ★5634 [`clash`] [`clash-meta`] [`cloudflare-workers`] [`mihomo`] [`singbox`] [`v2rayn`] [`v2rayng`] [`xray-core`]  
   sublink-worker 面向代理订阅链接的转换与分发场景，通常部署在 Cloudflare Workers 等边缘计算平台上，将原始订阅链接转换为客户端可直接导入的配置格式。它适合个人自建轻量级订阅服务，减少对独立服务器的依赖，借助 Worker 的低成本运行方式完成链接处理与统一入口管理，一般配合常见代理客户端使用。
 - [oschwartz10612/poppler-windows](https://github.com/oschwartz10612/poppler-windows) ★1642 [`poppler`] [`poppler-data`] [`poppler-feedstock`] [`windows`]  
   poppler-windows 提供 Poppler 的 Windows 预编译二进制包，使 PDF 渲染与处理工具无需本地编译即可运行。它主要用于在 Windows 上完成 PDF 文本提取、页面转图片、文档信息读取等任务，也常作为依赖 Poppler 的 Python 或其他应用的底层组件。适合需要快速部署 PDF 处理流程、又不愿自行搭建编译环境的开发者使用。
@@ -120,9 +120,9 @@
   QzonePhoto 面向 QQ 空间相册照片的下载与备份需求，通常借助浏览器登录状态或相关凭据访问相册，把图片按相册整理保存到本地，适合个人照片留存、迁移和归档等场景。使用前需留意账号权限、访问频率及平台规则，具体支持范围与操作方式以仓库说明为准。
 - [dslwind/qzone-photo-downloader](https://github.com/dslwind/qzone-photo-downloader) ★144 [`qqzone`]  
   面向 QQ 空间相册的图片批量下载工具，主要用于把个人或好友空间相册中的照片按相册分类保存到本地，适合备份多年积累的 QQ 空间影像资料，减少逐张手动保存的重复操作。此类工具通常需要登录凭据或 Cookie 才能访问受限相册，使用时应注意账号安全与隐私边界，仅下载自己有权访问和保存的内容；具体支持范围、运行方式和依赖环境以仓库说明为准。
-- [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) ★3022  
+- [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) ★3042  
   面向 Antigravity2 的中文本地化项目，主要用于整理并提供中文翻译、汉化补丁或相关说明，帮助中文用户降低使用该工具时的语言门槛。通常适合希望以中文界面或中文文档了解和使用 Antigravity2 的开发者与普通用户，也可作为社区协作维护翻译资源的参考；具体支持范围与安装方式需以仓库说明为准。
-- [sqlpxc/airhand](https://github.com/sqlpxc/airhand) ★1936  
+- [sqlpxc/airhand](https://github.com/sqlpxc/airhand) ★1951  
   airhand 从命名看面向隔空手势交互，主要用于通过摄像头或传感器捕捉手部动作并转换为控制指令，适合无接触操作、互动展示等场景。由于缺少可核实的仓库说明，具体功能边界、技术栈与运行方式建议以项目文档和示例代码为准，采用前先确认依赖环境与许可协议。
 - [Raccoon-Office/Box-Agent](https://github.com/Raccoon-Office/Box-Agent) ★19  
   Box-Agent 是 Raccoon-Office 组织下的一个智能体项目，名称中的“Raccoon”和“Office”暗示它面向办公自动化场景，通常适合用来探索或搭建基于大模型的办公助手流程。由于仓库公开信息有限，无法可靠确认它的具体技术栈和模块划分，但可以判断它属于 Agent 方向的项目，可能涉及任务编排、工具调用或对话式交互等常见能力，主要用于把办公场景中的重复操作交给自动化智能体处理，帮助开发者快速试验和集成自己的 AI 办公助手。适合希望基于现有骨架扩展企业或个人办公自动化能力的开发者参考，具体能力需要结合仓库文档进一步确认。
