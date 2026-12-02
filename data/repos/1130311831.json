@@ -5,17 +5,17 @@
         "full_name": "yuaotian\/antigravity-proxy",
         "name": "antigravity-proxy",
         "html_url": "https:\/\/github.com\/yuaotian\/antigravity-proxy",
-        "language": "C++",
+        "language": "JavaScript",
         "description": "antigravity-proxy 提供了一套网络代理解决方案，用于绕过地域和设备层网络访问限制，让用户可以正常访问被屏蔽的网站和服务。它特别适合开发者调试海外 API、访问开源资源，以及普通用户访问 Google、GitHub 等国外站点时保持连接稳定。项目通常提供轻量级部署方式，可运行于服务器或边缘计算环境，并支持自定义转发规则与加密链路，从而在保证速度的前提下降低被检测和阻断的风险。对于需要可持续稳定代理服务的人来说，这是一种实用工具。"
     },
     "summary": {
         "initial_stars": 2690,
-        "current_stars": 6427,
-        "star_diff": 3737,
-        "growth_rate": 138.92,
+        "current_stars": 6443,
+        "star_diff": 3753,
+        "growth_rate": 139.52,
         "first_seen": "2026-04-26 00:00",
-        "last_seen": "2026-12-02 18:00",
-        "data_points_count": 362
+        "last_seen": "2026-12-03 00:00",
+        "data_points_count": 363
     },
     "history": [
         {
@@ -2551,6 +2551,13 @@
             "stars": 6427,
             "forks": 400,
             "file": "data\/dist\/2026120218\/starList.public.json"
+        },
+        {
+            "date": "2026-12-03 00:00",
+            "timestamp": 1796227200,
+            "stars": 6443,
+            "forks": 403,
+            "file": "data\/dist\/2026120300\/starList.public.json"
         }
     ]
 }
