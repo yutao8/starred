@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-03 18:00:24",
+    "updated_at": "2026-12-04 00:00:22",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -772,7 +772,8 @@
         "2026120300": true,
         "2026120306": true,
         "2026120312": true,
-        "2026120318": true
+        "2026120318": true,
+        "2026120400": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7291,7 +7292,10 @@
         "jackwener\/bilibili-cli": 1172405518,
         "dsds-cmhl\/easyantigravity": 1372733975,
         "easyantigravity": 1372733975,
-        "1372733975": 1372733975
+        "1372733975": 1372733975,
+        "robbietilton\/editroom": 1459487673,
+        "editroom": 1459487673,
+        "1459487673": 1459487673
     },
     "repos_meta": {
         "13491895": {
@@ -18123,7 +18127,12 @@
             "id": 1372733975,
             "full_name": "DSDS-CMHL\/EasyAntigravity",
             "file": "data\/repos\/1372733975.json"
+        },
+        "1459487673": {
+            "id": 1459487673,
+            "full_name": "robbietilton\/Editroom",
+            "file": "data\/repos\/1459487673.json"
         }
     },
-    "snapshot_count": 771
+    "snapshot_count": 772
 }
