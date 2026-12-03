@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-03 12:00:17",
+    "updated_at": "2026-12-03 18:00:24",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -771,7 +771,8 @@
         "2026120218": true,
         "2026120300": true,
         "2026120306": true,
-        "2026120312": true
+        "2026120312": true,
+        "2026120318": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7287,7 +7288,10 @@
         "togg53192-cmd\/jailbreaks": 1273646780,
         "jailbreaks": 1273646780,
         "1273646780": 1273646780,
-        "jackwener\/bilibili-cli": 1172405518
+        "jackwener\/bilibili-cli": 1172405518,
+        "dsds-cmhl\/easyantigravity": 1372733975,
+        "easyantigravity": 1372733975,
+        "1372733975": 1372733975
     },
     "repos_meta": {
         "13491895": {
@@ -18114,7 +18118,12 @@
             "id": 1273646780,
             "full_name": "togg53192-cmd\/jailbreaks",
             "file": "data\/repos\/1273646780.json"
+        },
+        "1372733975": {
+            "id": 1372733975,
+            "full_name": "DSDS-CMHL\/EasyAntigravity",
+            "file": "data\/repos\/1372733975.json"
         }
     },
-    "snapshot_count": 770
+    "snapshot_count": 771
 }
