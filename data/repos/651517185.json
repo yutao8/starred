@@ -5,17 +5,17 @@
         "full_name": "NanmiCoder\/MediaCrawler",
         "name": "MediaCrawler",
         "html_url": "https:\/\/github.com\/NanmiCoder\/MediaCrawler",
-        "language": "Python",
+        "language": "Other",
         "description": "用于采集主流社交媒体平台公开数据的爬虫工具，目前支持小红书、抖音、快手、B站、微博等多个平台，能够抓取帖子、评论、用户信息等数据，并保存为结构化文件。适用于市场调研、舆情分析、内容运营等需要批量获取社交数据的场景，也可为模型训练提供数据集。项目基于Python实现，便于二次开发，但使用时需关注平台反爬机制和合规要求。"
     },
     "summary": {
         "initial_stars": 28313,
-        "current_stars": 72189,
-        "star_diff": 43876,
-        "growth_rate": 154.97,
+        "current_stars": 72186,
+        "star_diff": 43873,
+        "growth_rate": 154.96,
         "first_seen": "2025-07-08 08:00",
-        "last_seen": "2026-12-05 00:00",
-        "data_points_count": 732
+        "last_seen": "2026-12-05 06:00",
+        "data_points_count": 733
     },
     "history": [
         {
@@ -5141,6 +5141,13 @@
             "stars": 72189,
             "forks": 13545,
             "file": "data\/dist\/2026120500\/starList.public.json"
+        },
+        {
+            "date": "2026-12-05 06:00",
+            "timestamp": 1796421600,
+            "stars": 72186,
+            "forks": 13546,
+            "file": "data\/dist\/2026120506\/starList.public.json"
         }
     ]
 }
