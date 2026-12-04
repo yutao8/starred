@@ -5,17 +5,17 @@
         "full_name": "floccusaddon\/floccus",
         "name": "floccus",
         "html_url": "https:\/\/github.com\/floccusaddon\/floccus",
-        "language": "TypeScript",
+        "language": "JavaScript",
         "description": "开源的跨浏览器书签同步工具，用于在 Chrome、Firefox 等主流浏览器之间通过 WebDAV、Nextcloud 或本地文件同步书签，解决不同浏览器之间书签无法互通、以及依赖浏览器厂商云同步带来的隐私和锁定问题。配置灵活，通常适合希望自托管数据、注重隐私或需要在多浏览器间保持书签一致的用户，也可配合各类支持 WebDAV 的网盘使用。"
     },
     "summary": {
         "initial_stars": 6737,
-        "current_stars": 8758,
-        "star_diff": 2021,
-        "growth_rate": 30,
+        "current_stars": 8760,
+        "star_diff": 2023,
+        "growth_rate": 30.03,
         "first_seen": "2025-06-24 15:00",
-        "last_seen": "2026-12-04 18:00",
-        "data_points_count": 525
+        "last_seen": "2026-12-05 00:00",
+        "data_points_count": 526
     },
     "history": [
         {
@@ -3692,6 +3692,13 @@
             "stars": 8758,
             "forks": 349,
             "file": "data\/dist\/2026120418\/starList.public.json"
+        },
+        {
+            "date": "2026-12-05 00:00",
+            "timestamp": 1796400000,
+            "stars": 8760,
+            "forks": 349,
+            "file": "data\/dist\/2026120500\/starList.public.json"
         }
     ]
 }
