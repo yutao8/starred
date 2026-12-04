@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-04 12:00:18",
+    "updated_at": "2026-12-04 18:00:20",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -775,7 +775,8 @@
         "2026120318": true,
         "2026120400": true,
         "2026120406": true,
-        "2026120412": true
+        "2026120412": true,
+        "2026120418": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7297,7 +7298,10 @@
         "1372733975": 1372733975,
         "robbietilton\/editroom": 1459487673,
         "editroom": 1459487673,
-        "1459487673": 1459487673
+        "1459487673": 1459487673,
+        "dickwu\/apple-design-skill": 1168827461,
+        "apple-design-skill": 1168827461,
+        "1168827461": 1168827461
     },
     "repos_meta": {
         "13491895": {
@@ -18134,7 +18138,12 @@
             "id": 1459487673,
             "full_name": "robbietilton\/Editroom",
             "file": "data\/repos\/1459487673.json"
+        },
+        "1168827461": {
+            "id": 1168827461,
+            "full_name": "dickwu\/apple-design-skill",
+            "file": "data\/repos\/1168827461.json"
         }
     },
-    "snapshot_count": 774
+    "snapshot_count": 775
 }

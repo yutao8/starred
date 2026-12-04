@@ -10,12 +10,12 @@
     },
     "summary": {
         "initial_stars": 5077,
-        "current_stars": 5079,
-        "star_diff": 2,
-        "growth_rate": 0.04,
+        "current_stars": 5078,
+        "star_diff": 1,
+        "growth_rate": 0.02,
         "first_seen": "2025-06-24 15:00",
-        "last_seen": "2026-12-02 18:00",
-        "data_points_count": 105
+        "last_seen": "2026-12-04 18:00",
+        "data_points_count": 106
     },
     "history": [
         {
@@ -752,6 +752,13 @@
             "stars": 5079,
             "forks": 881,
             "file": "data\/dist\/2026120218\/starList.public.json"
+        },
+        {
+            "date": "2026-12-04 18:00",
+            "timestamp": 1796378400,
+            "stars": 5078,
+            "forks": 881,
+            "file": "data\/dist\/2026120418\/starList.public.json"
         }
     ]
 }
