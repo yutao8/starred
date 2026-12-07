@@ -12,7 +12,7 @@
 | 📦 **收录仓库总量** | **2,125+** 个 | 涵盖 AI/LLM、后端开发、系统工具、前端框架等多领域 |
 | 🌐 **覆盖编程语言** | **57** 种 | Python、TypeScript、Go、Rust、JavaScript、PHP 等 |
 | 🤖 **AI 中文解析** | **100%** 覆盖 | 大模型深度提炼核心定位、功能亮点与实战应用场景 |
-| 🕒 **最后更新时间** | **2026-12-07 18:00:26** | 自动同步最新 Star 列表与历史快照 |
+| 🕒 **最后更新时间** | **2026-12-08 00:00:20** | 自动同步最新 Star 列表与历史快照 |
 
 ---
 
@@ -21,7 +21,7 @@
 - [**🚀 趋势分析报告 (Markdown)**](data/trend.md) — 7天增量/增长率/综合热度等多维排行榜
 - [**📊 趋势排行可视化看板 (trend.html)**](trend.html) — 交互式趋势看板与历史快照浏览器
 - [**📈 单项目历史折线图 (history.html)**](history.html) — 基于 ECharts 的项目 Star & Fork 增长轨迹走势
-- [**📚 查看全量仓库清单 (ALL.md)**](data/dist/2026120718/ALL.md) — 完整仓库归档与离线索引
+- [**📚 查看全量仓库清单 (ALL.md)**](data/dist/2026120800/ALL.md) — 完整仓库归档与离线索引
 - [**📖 部署与配置文档 (DEPLOY.md)**](DEPLOY.md) — 本地运行与 GitHub Actions 自动化配置
 - [**🔌 History API 接口文档 (HISTORY_API.md)**](HISTORY_API.md) — 开放 JSON API 格式规范
 
@@ -34,30 +34,30 @@
 ### 1. 综合热度 Top 5
 | # | 仓库 | 语言 | 当前 ★ | 7天增量 | 增长率 | 核心简介 |
 |:-:|:---|:---:|-------:|-------:|-------:|:---|
-| 1 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 10,529 | **+2,477** | +30.7625% | 辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用… |
-| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 91,694 | **+7,247** | +8.5817% | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希… |
-| 3 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | `JavaScript` | 6,900 | **+1,323** | +23.7224% | 围绕 Apple 设计语言整理的技能资源，将界面规范、交互习惯与视觉细节… |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | `TypeScript` | 491,911 | **+7,918** | +1.636% | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人… |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | `Shell` | 341,601 | **+5,663** | +1.6857% | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进… |
+| 1 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 10,593 | **+2,488** | +30.6971% | 辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用… |
+| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 92,029 | **+7,278** | +8.5875% | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希… |
+| 3 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | `JavaScript` | 6,990 | **+1,413** | +25.3362% | 围绕 Apple 设计语言整理的技能资源，将界面规范、交互习惯与视觉细节… |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | `TypeScript` | 492,224 | **+7,813** | +1.6129% | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人… |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | `Shell` | 341,784 | **+5,604** | +1.667% | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进… |
 
 ### 2. 增速黑马 Top 5（≥500 ★）
 | # | 仓库 | 语言 | 当前 ★ | 增长率 | 7天增量 | 日均新增 |
 |:-:|:---|:---:|-------:|-------:|-------:|-------:|
-| 1 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 10,529 | **+30.7625%** | +2,477 | +353.86 ★/天 |
-| 2 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | `JavaScript` | 6,900 | **+23.7224%** | +1,323 | +441 ★/天 |
-| 3 | [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | `Rust` | 2,402 | **+20.4614%** | +408 | +58.29 ★/天 |
-| 4 | [robbietilton/Editroom](https://github.com/robbietilton/Editroom) | `Swift` | 2,144 | **+17.2225%** | +315 | +84 ★/天 |
-| 5 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `JavaScript` | 3,494 | **+13.0379%** | +403 | +57.57 ★/天 |
+| 1 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | `JavaScript` | 10,593 | **+30.6971%** | +2,488 | +355.43 ★/天 |
+| 2 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | `JavaScript` | 6,990 | **+25.3362%** | +1,413 | +434.77 ★/天 |
+| 3 | [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | `Rust` | 2,406 | **+20.1798%** | +404 | +57.71 ★/天 |
+| 4 | [robbietilton/Editroom](https://github.com/robbietilton/Editroom) | `Swift` | 2,172 | **+18.7534%** | +343 | +85.75 ★/天 |
+| 5 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `JavaScript` | 3,513 | **+12.8493%** | +400 | +57.14 ★/天 |
 
 ### 3. 主流语言生态增长格局
 | # | 编程语言 | 收录仓库数 | Star 资产总量 | 7天总增量 | Fork 总增量 | 日均增/库 |
 |:-:|:---|-------:|-----------:|----------:|----------:|----------:|
-| 1 | **TypeScript** | 168 | 5,584,631 | **+39,526 ★** | +5,390 | +33.61 ★ |
-| 2 | **JavaScript** | 155 | 2,436,668 | **+20,550 ★** | +3,107 | +20.56 ★ |
-| 3 | **Python** | 146 | 4,479,295 | **+18,945 ★** | +2,763 | +18.54 ★ |
-| 4 | **Go** | 91 | 1,974,335 | **+9,962 ★** | +1,307 | +15.61 ★ |
-| 5 | **Rust** | 34 | 1,353,656 | **+9,723 ★** | +1,175 | +40.86 ★ |
-| 6 | **Other** | 84 | 2,235,830 | **+7,124 ★** | +1,508 | +12.11 ★ |
+| 1 | **TypeScript** | 167 | 5,563,718 | **+39,409 ★** | +5,313 | +33.71 ★ |
+| 2 | **JavaScript** | 154 | 2,444,674 | **+20,404 ★** | +3,084 | +20.44 ★ |
+| 3 | **Python** | 143 | 4,481,062 | **+19,007 ★** | +2,778 | +18.98 ★ |
+| 4 | **Go** | 98 | 2,003,576 | **+9,827 ★** | +1,270 | +14.31 ★ |
+| 5 | **Rust** | 33 | 1,351,341 | **+9,644 ★** | +1,155 | +41.76 ★ |
+| 6 | **Other** | 86 | 2,238,010 | **+7,249 ★** | +1,558 | +12.03 ★ |
 
 ---
 
@@ -82,23 +82,23 @@
 
 | 编程语言 | 收录数量 | 完整分类列表 |
 | :--- | :---: | :--- |
-| **JavaScript** | 323 个仓库 | [查看全部 JavaScript 项目 →](data/dist/2026120718/LANG_JavaScript.md) |
-| **PHP** | 286 个仓库 | [查看全部 PHP 项目 →](data/dist/2026120718/LANG_PHP.md) |
-| **Python** | 260 个仓库 | [查看全部 Python 项目 →](data/dist/2026120718/LANG_Python.md) |
-| **TypeScript** | 235 个仓库 | [查看全部 TypeScript 项目 →](data/dist/2026120718/LANG_TypeScript.md) |
-| **NaN** | 175 个仓库 | [查看全部 NaN 项目 →](data/dist/2026120718/LANG_NaN.md) |
-| **Go** | 141 个仓库 | [查看全部 Go 项目 →](data/dist/2026120718/LANG_Go.md) |
-| **Shell** | 92 个仓库 | [查看全部 Shell 项目 →](data/dist/2026120718/LANG_Shell.md) |
-| **Java** | 79 个仓库 | [查看全部 Java 项目 →](data/dist/2026120718/LANG_Java.md) |
-| **C** | 74 个仓库 | [查看全部 C 项目 →](data/dist/2026120718/LANG_C.md) |
-| **C#** | 68 个仓库 | [查看全部 C# 项目 →](data/dist/2026120718/LANG_C_.md) |
-| **C++** | 63 个仓库 | [查看全部 C++ 项目 →](data/dist/2026120718/LANG_C__.md) |
-| **HTML** | 61 个仓库 | [查看全部 HTML 项目 →](data/dist/2026120718/LANG_HTML.md) |
-| **Vue** | 44 个仓库 | [查看全部 Vue 项目 →](data/dist/2026120718/LANG_Vue.md) |
-| **Kotlin** | 42 个仓库 | [查看全部 Kotlin 项目 →](data/dist/2026120718/LANG_Kotlin.md) |
-| **Rust** | 41 个仓库 | [查看全部 Rust 项目 →](data/dist/2026120718/LANG_Rust.md) |
+| **JavaScript** | 323 个仓库 | [查看全部 JavaScript 项目 →](data/dist/2026120800/LANG_JavaScript.md) |
+| **PHP** | 286 个仓库 | [查看全部 PHP 项目 →](data/dist/2026120800/LANG_PHP.md) |
+| **Python** | 260 个仓库 | [查看全部 Python 项目 →](data/dist/2026120800/LANG_Python.md) |
+| **TypeScript** | 235 个仓库 | [查看全部 TypeScript 项目 →](data/dist/2026120800/LANG_TypeScript.md) |
+| **NaN** | 175 个仓库 | [查看全部 NaN 项目 →](data/dist/2026120800/LANG_NaN.md) |
+| **Go** | 141 个仓库 | [查看全部 Go 项目 →](data/dist/2026120800/LANG_Go.md) |
+| **Shell** | 92 个仓库 | [查看全部 Shell 项目 →](data/dist/2026120800/LANG_Shell.md) |
+| **Java** | 79 个仓库 | [查看全部 Java 项目 →](data/dist/2026120800/LANG_Java.md) |
+| **C** | 74 个仓库 | [查看全部 C 项目 →](data/dist/2026120800/LANG_C.md) |
+| **C#** | 68 个仓库 | [查看全部 C# 项目 →](data/dist/2026120800/LANG_C_.md) |
+| **C++** | 63 个仓库 | [查看全部 C++ 项目 →](data/dist/2026120800/LANG_C__.md) |
+| **HTML** | 61 个仓库 | [查看全部 HTML 项目 →](data/dist/2026120800/LANG_HTML.md) |
+| **Vue** | 44 个仓库 | [查看全部 Vue 项目 →](data/dist/2026120800/LANG_Vue.md) |
+| **Kotlin** | 42 个仓库 | [查看全部 Kotlin 项目 →](data/dist/2026120800/LANG_Kotlin.md) |
+| **Rust** | 41 个仓库 | [查看全部 Rust 项目 →](data/dist/2026120800/LANG_Rust.md) |
 
-> 更多语言请查看 [**→ 所有仓库归档 (ALL.md)**](data/dist/2026120718/ALL.md)
+> 更多语言请查看 [**→ 所有仓库归档 (ALL.md)**](data/dist/2026120800/ALL.md)
 
 ---
 
@@ -106,23 +106,23 @@
 
 > 以下为知识库最新收录并完成 AI 解析的高价值开源项目：
 
-- [jdhdevelop/night-ear](https://github.com/jdhdevelop/night-ear) ★21  
+- [jdhdevelop/night-ear](https://github.com/jdhdevelop/night-ear) ★25  
   night-ear 从仓库命名看面向夜间声音采集与监听场景，通常适合环境音频记录、异常声响提醒或睡眠相关声音分析等用途，可用于搭建轻量的夜间音频监测能力。项目由 jdhdevelop 维护，具体实现语言、依赖和运行平台需以仓库说明为准，适合希望了解或二次开发夜间声音监听方案的开发者参考。
-- [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) ★6900 [`apple-hig`] [`claude-code`] [`codex`] [`cursor`] [`design-system`] [`electron`] [`flutter`] [`liquid-glass`] [`tauri`] [`ui-ux`]  
+- [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) ★6990 [`apple-hig`] [`claude-code`] [`codex`] [`cursor`] [`design-system`] [`electron`] [`flutter`] [`liquid-glass`] [`tauri`] [`ui-ux`]  
   围绕 Apple 设计语言整理的技能资源，将界面规范、交互习惯与视觉细节整理成可复用的参考内容，主要面向需要产出苹果风格界面的设计与开发场景，例如界面评审、组件样式对齐、动效与排版间距把控，也适合作为 AI 助手或自动化流程中的设计知识补充，帮助减少凭直觉随意设计导致的不一致，具体内容以仓库内实际文件为准。
-- [robbietilton/Editroom](https://github.com/robbietilton/Editroom) ★2144  
+- [robbietilton/Editroom](https://github.com/robbietilton/Editroom) ★2172  
   Editroom 提供轻量级在线编辑界面，主要用于在浏览器中快速打开、修改和保存文本或代码内容，适合临时记录、演示编辑流程以及搭建简易协作编辑入口。仓库可作为前端编辑器界面与基础编辑交互的参考实现，便于按需接入文件存储、用户管理或实时同步等后端能力；具体功能与运行方式以仓库说明为准。
-- [DSDS-CMHL/EasyAntigravity](https://github.com/DSDS-CMHL/EasyAntigravity) ★370  
+- [DSDS-CMHL/EasyAntigravity](https://github.com/DSDS-CMHL/EasyAntigravity) ★369  
   EasyAntigravity 旨在简化 Antigravity 相关工具或流程的使用，降低上手与配置门槛，适合希望快速体验、验证或集成 Antigravity 工作流，并减少重复手动操作的用户。从仓库命名看，它可能提供启动、配置封装或辅助操作等能力；具体功能、支持平台和适用场景应以项目文档与实际代码为准，涉及反重力模拟或创意实验时通常还需结合相应运行环境使用。
-- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) ★25980  
+- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) ★26146  
   汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需以仓库实际文件为准。适合需要研究越狱机制、测试模型安全边界或复现相关配置的开发者与安全爱好者参考，使用时应留意平台版本兼容性与合规风险。
-- [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) ★10529 [`browser-automation`] [`chrome-extension`] [`google-auth`] [`manifest-v3`] [`sms-verification`]  
+- [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) ★10593 [`browser-automation`] [`chrome-extension`] [`google-auth`] [`manifest-v3`] [`sms-verification`]  
   辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用于自动化脚本、无图形界面的服务器或远程环境中完成扫码登录、接收并回填验证码，减少人工介入。适合账号自动化、测试环境登录、验证码中继等场景。具体支持的验证方式、配置方法与运行依赖需参考仓库说明与源码实现。
 - [MikeWang000000/n4](https://github.com/MikeWang000000/n4) ★210  
   n4 用于探测当前网络出口的 NAT 类型，可区分全锥形、受限锥形、端口受限锥形和对称 NAT，通常借助 STUN 服务与轻量脚本实现，无需编译安装即可在路由器、VPS 或普通主机上运行。它适合在上传、P2P 穿透、端口打洞等操作前先判断网络是否具备打洞条件，也便于排查不同网络环境下 IPv4 NAT 行为的差异。检测结果受所用 STUN 服务器与本地网络配置影响，一般建议多次测试，并结合实际打洞工具进一步验证可用性。
-- [7Sageer/sublink-worker](https://github.com/7Sageer/sublink-worker) ★5676 [`clash`] [`clash-meta`] [`cloudflare-workers`] [`mihomo`] [`singbox`] [`v2rayn`] [`v2rayng`] [`xray-core`]  
+- [7Sageer/sublink-worker](https://github.com/7Sageer/sublink-worker) ★5677 [`clash`] [`clash-meta`] [`cloudflare-workers`] [`mihomo`] [`singbox`] [`v2rayn`] [`v2rayng`] [`xray-core`]  
   sublink-worker 面向代理订阅链接的转换与分发场景，通常部署在 Cloudflare Workers 等边缘计算平台上，将原始订阅链接转换为客户端可直接导入的配置格式。它适合个人自建轻量级订阅服务，减少对独立服务器的依赖，借助 Worker 的低成本运行方式完成链接处理与统一入口管理，一般配合常见代理客户端使用。
-- [oschwartz10612/poppler-windows](https://github.com/oschwartz10612/poppler-windows) ★1651 [`poppler`] [`poppler-data`] [`poppler-feedstock`] [`windows`]  
+- [oschwartz10612/poppler-windows](https://github.com/oschwartz10612/poppler-windows) ★1653 [`poppler`] [`poppler-data`] [`poppler-feedstock`] [`windows`]  
   poppler-windows 提供 Poppler 的 Windows 预编译二进制包，使 PDF 渲染与处理工具无需本地编译即可运行。它主要用于在 Windows 上完成 PDF 文本提取、页面转图片、文档信息读取等任务，也常作为依赖 Poppler 的 Python 或其他应用的底层组件。适合需要快速部署 PDF 处理流程、又不愿自行搭建编译环境的开发者使用。
 - [11273/QzonePhoto](https://github.com/11273/QzonePhoto) ★226 [`batch-download`] [`cross-platform`] [`electron`] [`photo-downloader`] [`privacy-protection`] [`qq-zone`] [`qzone`]  
   QzonePhoto 面向 QQ 空间相册照片的下载与备份需求，通常借助浏览器登录状态或相关凭据访问相册，把图片按相册整理保存到本地，适合个人照片留存、迁移和归档等场景。使用前需留意账号权限、访问频率及平台规则，具体支持范围与操作方式以仓库说明为准。
