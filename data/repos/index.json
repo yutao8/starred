@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-07 12:00:18",
+    "updated_at": "2026-12-07 18:00:22",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -787,7 +787,8 @@
         "2026120618": true,
         "2026120700": true,
         "2026120706": true,
-        "2026120712": true
+        "2026120712": true,
+        "2026120718": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7312,7 +7313,10 @@
         "1459487673": 1459487673,
         "dickwu\/apple-design-skill": 1168827461,
         "apple-design-skill": 1168827461,
-        "1168827461": 1168827461
+        "1168827461": 1168827461,
+        "jdhdevelop\/night-ear": 1486464557,
+        "night-ear": 1486464557,
+        "1486464557": 1486464557
     },
     "repos_meta": {
         "13491895": {
@@ -18154,7 +18158,12 @@
             "id": 1168827461,
             "full_name": "dickwu\/apple-design-skill",
             "file": "data\/repos\/1168827461.json"
+        },
+        "1486464557": {
+            "id": 1486464557,
+            "full_name": "jdhdevelop\/night-ear",
+            "file": "data\/repos\/1486464557.json"
         }
     },
-    "snapshot_count": 786
+    "snapshot_count": 787
 }
