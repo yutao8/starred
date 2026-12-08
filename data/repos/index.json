@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-08 18:00:20",
+    "updated_at": "2026-12-09 00:00:19",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -792,7 +792,8 @@
         "2026120800": true,
         "2026120806": true,
         "2026120812": true,
-        "2026120818": true
+        "2026120818": true,
+        "2026120900": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7324,7 +7325,9 @@
         "ayangweb\/ecopaste": 808503417,
         "likelovewant\/ollama-for-amd": 795589161,
         "ollama-for-amd": 795589161,
-        "795589161": 795589161
+        "795589161": 795589161,
+        "gurecn\/yuyanime-android": 805199381,
+        "yuyanime-android": 805199381
     },
     "repos_meta": {
         "13491895": {
@@ -16804,7 +16807,7 @@
         },
         "805199381": {
             "id": 805199381,
-            "full_name": "gurecn\/YuyanIme",
+            "full_name": "gurecn\/YuyanIme-android",
             "file": "data\/repos\/805199381.json"
         },
         "55626935": {
@@ -18178,5 +18181,5 @@
             "file": "data\/repos\/795589161.json"
         }
     },
-    "snapshot_count": 791
+    "snapshot_count": 792
 }

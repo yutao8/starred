@@ -2,20 +2,20 @@
     "status": "success",
     "repo": {
         "id": 805199381,
-        "full_name": "gurecn\/YuyanIme",
-        "name": "YuyanIme",
+        "full_name": "gurecn\/YuyanIme-android",
+        "name": "YuyanIme-android",
         "html_url": "https:\/\/github.com\/gurecn\/YuyanIme",
         "language": "Kotlin",
         "description": "gurecn\/YuyanIme 是一个中文输入法项目，主要用于提供基于拼音或其他编码方案的文字录入能力，帮助用户在桌面或移动设备上高效输入汉字。它通常适合那些需要轻量级、可定制输入体验的开发者或普通用户，尤其是偏好离线使用或对系统自带输入法不满意的场景。项目可能涉及候选词排序、按键映射和词库维护等基础功能，以改善中文输入的准确性和响应速度。由于具体实现细节有限，以上说明基于仓库名称和输入法生态的常见特征推断，整体而言它面向中文输入解决方案的实用工具。"
     },
     "summary": {
         "initial_stars": 3324,
-        "current_stars": 3832,
-        "star_diff": 508,
-        "growth_rate": 15.28,
+        "current_stars": 3833,
+        "star_diff": 509,
+        "growth_rate": 15.31,
         "first_seen": "2026-04-26 00:00",
-        "last_seen": "2026-12-08 18:00",
-        "data_points_count": 262
+        "last_seen": "2026-12-09 00:00",
+        "data_points_count": 263
     },
     "history": [
         {
@@ -1851,6 +1851,13 @@
             "stars": 3832,
             "forks": 232,
             "file": "data\/dist\/2026120818\/starList.public.json"
+        },
+        {
+            "date": "2026-12-09 00:00",
+            "timestamp": 1796745600,
+            "stars": 3833,
+            "forks": 234,
+            "file": "data\/dist\/2026120900\/starList.public.json"
         }
     ]
 }
