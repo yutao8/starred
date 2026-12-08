@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-08 12:00:18",
+    "updated_at": "2026-12-08 18:00:20",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -791,7 +791,8 @@
         "2026120718": true,
         "2026120800": true,
         "2026120806": true,
-        "2026120812": true
+        "2026120812": true,
+        "2026120818": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7320,7 +7321,10 @@
         "jdhdevelop\/night-ear": 1486464557,
         "night-ear": 1486464557,
         "1486464557": 1486464557,
-        "ayangweb\/ecopaste": 808503417
+        "ayangweb\/ecopaste": 808503417,
+        "likelovewant\/ollama-for-amd": 795589161,
+        "ollama-for-amd": 795589161,
+        "795589161": 795589161
     },
     "repos_meta": {
         "13491895": {
@@ -18167,7 +18171,12 @@
             "id": 1486464557,
             "full_name": "jdhdevelop\/night-ear",
             "file": "data\/repos\/1486464557.json"
+        },
+        "795589161": {
+            "id": 795589161,
+            "full_name": "likelovewant\/ollama-for-amd",
+            "file": "data\/repos\/795589161.json"
         }
     },
-    "snapshot_count": 790
+    "snapshot_count": 791
 }
