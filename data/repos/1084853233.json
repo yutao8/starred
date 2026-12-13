@@ -2,20 +2,20 @@
     "status": "success",
     "repo": {
         "id": 1084853233,
-        "full_name": "VoltAgent\/awesome-agent-skills",
-        "name": "awesome-agent-skills",
+        "full_name": "VoltAgent\/claude-code-skills",
+        "name": "claude-code-skills",
         "html_url": "https:\/\/github.com\/VoltAgent\/awesome-agent-skills",
         "language": "Other",
         "description": "整理智能体（Agent）技能与工具资源的精选列表，覆盖提示词、插件、扩展能力及实际用例，方便开发者快速查找可用于构建或增强AI代理的功能模块。通常适合正在设计自定义助手、自动化工作流或研究Agent生态的人群，帮助定位现有解决方案、避免重复造轮子，也适合作为学习与选型的参考索引。列表内容随社区更新，集中呈现开源项目与实用资料，便于对比和筛选。"
     },
     "summary": {
         "initial_stars": 28441,
-        "current_stars": 38044,
-        "star_diff": 9603,
-        "growth_rate": 33.76,
+        "current_stars": 38050,
+        "star_diff": 9609,
+        "growth_rate": 33.79,
         "first_seen": "2026-07-20 06:00",
-        "last_seen": "2026-12-13 12:00",
-        "data_points_count": 430
+        "last_seen": "2026-12-13 18:00",
+        "data_points_count": 431
     },
     "history": [
         {
@@ -3027,6 +3027,13 @@
             "stars": 38044,
             "forks": 4470,
             "file": "data\/dist\/2026121312\/starList.public.json"
+        },
+        {
+            "date": "2026-12-13 18:00",
+            "timestamp": 1797156000,
+            "stars": 38050,
+            "forks": 4471,
+            "file": "data\/dist\/2026121318\/starList.public.json"
         }
     ]
 }
