@@ -1,7 +1,7 @@
 # 🔥 GitHub Star 趋势分析报告
 
-> 生成时间：**2026-12-17 18:00:28** · 分析窗口：**7 天**（2026-12-10 18:00:00 ～ 2026-12-17 18:00:00）  
-> 统计仓库：**1299** 个（≥ 500 ★ 仓库） · 总索引：**2172** 个
+> 生成时间：**2026-12-18 00:00:24** · 分析窗口：**7 天**（2026-12-11 00:00:00 ～ 2026-12-18 00:00:00）  
+> 统计仓库：**1289** 个（≥ 500 ★ 仓库） · 总索引：**2172** 个
 
 ## 📋 本期摘要
 
@@ -9,8 +9,8 @@
 |:-----|:-----|
 | 🔥 综合热度最高 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
 | ⭐ Star 增量最多 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) |
-| 🚀 增长率最快 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
-| 🌐 最热语言 | TypeScript（+33,254 ★） |
+| 🚀 增长率最快 | [robbietilton/Editroom](https://github.com/robbietilton/Editroom) |
+| 🌐 最热语言 | TypeScript（+33,369 ★） |
 
 ---
 
@@ -20,26 +20,26 @@
 
 | # | 仓库 | 语言 | 描述 | 热度 🔥 | ★ 增量 | 增长率 | Fork 增 |
 |:-:|:-----|:----:|:-----|-------:|------:|-------:|--------:|
-| 1 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | **92.8** | +4,426 | +21.0571% | +376 |
-| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | **85.2** | +8,145 | +8.5552% | +1,107 |
-| 3 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | **75.8** | +7,117 | +1.4372% | +1,106 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | **75.6** | +6,854 | +3.2927% | +519 |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | **72.9** | +6,171 | +1.794% | +479 |
-| 6 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 🟨 JavaScript | 围绕 agy 相关场景整理的实用工具集合，把零散的小功能收敛到统一的工具入口，主要用于减少重复操作、简化日常任务处理。适… | **71.7** | +925 | +15.8853% | +77 |
-| 7 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 🟨 JavaScript | 围绕 Apple 设计语言整理的技能资源，将界面规范、交互习惯与视觉细节整理成可复用的参考内容，主要面向需要产出苹果风格… | **71.4** | +1,094 | +14.5266% | +81 |
-| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | **71.0** | +3,904 | +1.4469% | +848 |
-| 9 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | **70.2** | +2,054 | +7.9043% | +198 |
-| 10 | [robbietilton/Editroom](https://github.com/robbietilton/Editroom) | 🍎 Swift | Editroom 提供轻量级在线编辑界面，主要用于在浏览器中快速打开、修改和保存文本或代码内容，适合临时记录、演示编辑流… | **68.7** | +430 | +18.3682% | +57 |
-| 11 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | **68.2** | +3,460 | +1.1811% | +460 |
-| 12 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | **68.0** | +2,290 | +4.8247% | +250 |
-| 13 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | **65.4** | +1,494 | +5.5319% | +206 |
-| 14 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🟨 JavaScript | 面向希望低成本试用大模型能力的开发者，该仓库围绕免费模型这一主题，提供可参考的配置与调用示例；仓库名中的 dsh 通常被… | **63.5** | +2,555 | +2.6433% | +100 |
-| 15 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | **62.1** | +1,549 | +1.1526% | +370 |
-| 16 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | **61.2** | +2,409 | +1.101% | +95 |
-| 17 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | **60.7** | +1,519 | +0.6543% | +289 |
-| 18 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | **60.3** | +1,705 | +0.8495% | +176 |
-| 19 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | ⚙️ C++ | crossdesk 面向跨平台桌面端使用场景，从仓库命名来看，其目标通常是为 Windows、macOS、Linux 等… | **59.6** | +811 | +6.0522% | +78 |
-| 20 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | **59.4** | +2,139 | +0.6202% | +82 |
+| 1 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | **89.0** | +4,150 | +19.4134% | +366 |
+| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | **84.5** | +8,145 | +8.5267% | +1,102 |
+| 3 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | **75.7** | +7,152 | +1.4435% | +1,116 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | **75.4** | +6,863 | +3.2941% | +517 |
+| 5 | [robbietilton/Editroom](https://github.com/robbietilton/Editroom) | 🍎 Swift | Editroom 提供轻量级在线编辑界面，主要用于在浏览器中快速打开、修改和保存文本或代码内容，适合临时记录、演示编辑流… | **73.7** | +526 | +22.3449% | +67 |
+| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | **72.8** | +6,289 | +1.8271% | +467 |
+| 7 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | **70.7** | +3,805 | +1.4092% | +851 |
+| 8 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 🟨 JavaScript | 围绕 Apple 设计语言整理的技能资源，将界面规范、交互习惯与视觉细节整理成可复用的参考内容，主要面向需要产出苹果风格… | **69.8** | +1,081 | +14.2631% | +77 |
+| 9 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 🟨 JavaScript | 围绕 agy 相关场景整理的实用工具集合，把零散的小功能收敛到统一的工具入口，主要用于减少重复操作、简化日常任务处理。适… | **69.7** | +902 | +15.348% | +74 |
+| 10 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | **69.1** | +1,999 | +7.6537% | +190 |
+| 11 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | **68.2** | +3,533 | +1.2057% | +456 |
+| 12 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | **67.6** | +2,295 | +4.8253% | +242 |
+| 13 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | **64.8** | +1,474 | +5.4427% | +202 |
+| 14 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🟨 JavaScript | 面向希望低成本试用大模型能力的开发者，该仓库围绕免费模型这一主题，提供可参考的配置与调用示例；仓库名中的 dsh 通常被… | **63.1** | +2,512 | +2.5954% | +97 |
+| 15 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | **62.0** | +1,562 | +1.1618% | +357 |
+| 16 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | **61.0** | +2,415 | +1.1033% | +92 |
+| 17 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | **60.9** | +1,556 | +0.67% | +300 |
+| 18 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | **60.3** | +1,717 | +0.8553% | +178 |
+| 19 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | ⚙️ C++ | crossdesk 面向跨平台桌面端使用场景，从仓库命名来看，其目标通常是为 Windows、macOS、Linux 等… | **59.8** | +847 | +6.3209% | +81 |
+| 20 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | **59.3** | +2,135 | +0.6189% | +83 |
 
 ## 🚀 Star 增长率 Top 20（最近 7 天）（≥ 500 ★ 仓库）
 
@@ -47,26 +47,26 @@
 
 | # | 仓库 | 语言 | 描述 | 当前 ★ | Star 增量 | 增长率 | 日均 |
 |:-:|:-----|:----:|:-----|-------:|-------:|-------:|-----:|
-| 1 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 25,445 | +4,426 | +21.0571% | +632.29 |
-| 2 | [robbietilton/Editroom](https://github.com/robbietilton/Editroom) | 🍎 Swift | Editroom 提供轻量级在线编辑界面，主要用于在浏览器中快速打开、修改和保存文本或代码内容，适合临时记录、演示编辑流… | 2,771 | +430 | +18.3682% | +61.43 |
-| 3 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 🟨 JavaScript | 围绕 agy 相关场景整理的实用工具集合，把零散的小功能收敛到统一的工具入口，主要用于减少重复操作、简化日常任务处理。适… | 6,748 | +925 | +15.8853% | +132.14 |
-| 4 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 🟨 JavaScript | 围绕 Apple 设计语言整理的技能资源，将界面规范、交互习惯与视觉细节整理成可复用的参考内容，主要面向需要产出苹果风格… | 8,625 | +1,094 | +14.5266% | +156.29 |
-| 5 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 103,350 | +8,145 | +8.5552% | +1163.57 |
-| 6 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 28,040 | +2,054 | +7.9043% | +293.43 |
-| 7 | [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) | 🟨 JavaScript | 汇总 AI 编程相关福利与资源，主要用于整理免费额度、优惠活动、试用渠道及常用工具清单，帮助开发者降低使用 AI 编程助… | 1,631 | +114 | +7.5148% | +16.29 |
-| 8 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | ⚙️ C++ | crossdesk 面向跨平台桌面端使用场景，从仓库命名来看，其目标通常是为 Windows、macOS、Linux 等… | 14,211 | +811 | +6.0522% | +135.17 |
-| 9 | [ithtelab/workbuddy-manager](https://github.com/ithtelab/workbuddy-manager) | 🐍 Python | workbuddy-manager 围绕“工作伙伴”或工作助手场景提供管理能力，主要用于集中管理、配置和调度多个工作助手… | 3,547 | +195 | +5.8174% | +27.86 |
-| 10 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 🟨 JavaScript | 面向 Antigravity2 的中文本地化项目，主要用于整理并提供中文翻译、汉化补丁或相关说明，帮助中文用户降低使用该… | 3,899 | +209 | +5.664% | +29.86 |
-| 11 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 28,501 | +1,494 | +5.5319% | +213.43 |
-| 12 | [88lin/workbuddy-auto-signin](https://github.com/88lin/workbuddy-auto-signin) | 🐍 Python | workbuddy-auto-signin 面向 WorkBuddy 提供自动签到能力，主要用于减少每日手动打卡或签到带… | 3,184 | +149 | +4.9094% | +21.29 |
-| 13 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 49,754 | +2,290 | +4.8247% | +327.14 |
-| 14 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | 🟨 JavaScript | 辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用于自动化脚本、无图形界面的服务器或远程环境中完成… | 11,696 | +522 | +4.6716% | +74.57 |
-| 15 | [fancyboi999/goofish-cli](https://github.com/fancyboi999/goofish-cli) | 🐍 Python | goofish-cli 面向闲鱼（Goofish）的命令行使用场景，主要用于在终端中检索、浏览和查看二手商品相关信息，减… | 575 | +25 | +4.5455% | +3.57 |
-| 16 | [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | 🦀 Rust | airhand 从命名看面向隔空手势交互，主要用于通过摄像头或传感器捕捉手部动作并转换为控制指令，适合无接触操作、互动展… | 2,593 | +110 | +4.4301% | +15.71 |
-| 17 | [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | ⚙️ C++ | 用于整理多个小规模应用，通常适合开发者作为个人工具集或练习项目参考。仓库以统一的命名方式汇集若干功能独立的子应用，便于单… | 8,896 | +374 | +4.3886% | +53.43 |
-| 18 | [cbingb666/115master](https://github.com/cbingb666/115master) | 🔷 TypeScript | 面向 115 网盘用户的辅助工具项目，主要用于弥补官方客户端在批量操作、文件整理和日常管理上的不足，帮助用户更高效地处理… | 1,063 | +44 | +4.318% | +0.5 |
-| 19 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 🟨 JavaScript | citrolabs/ego-lite 面向轻量级使用场景，从命名看是 ego 相关项目的精简版本，重点在于减少依赖与集成… | 28,324 | +1,132 | +4.163% | +161.71 |
-| 20 | [cv-cat/catbus](https://github.com/cv-cat/catbus) | 🔷 TypeScript | catbus 定位为轻量级消息总线/事件总线，主要用于应用内部模块之间的消息传递、事件通知与发布订阅，帮助解耦生产者和消… | 719 | +26 | +3.7518% | +3.71 |
+| 1 | [robbietilton/Editroom](https://github.com/robbietilton/Editroom) | 🍎 Swift | Editroom 提供轻量级在线编辑界面，主要用于在浏览器中快速打开、修改和保存文本或代码内容，适合临时记录、演示编辑流… | 2,880 | +526 | +22.3449% | +75.14 |
+| 2 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 25,527 | +4,150 | +19.4134% | +592.86 |
+| 3 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 🟨 JavaScript | 围绕 agy 相关场景整理的实用工具集合，把零散的小功能收敛到统一的工具入口，主要用于减少重复操作、简化日常任务处理。适… | 6,779 | +902 | +15.348% | +128.86 |
+| 4 | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 🟨 JavaScript | 围绕 Apple 设计语言整理的技能资源，将界面规范、交互习惯与视觉细节整理成可复用的参考内容，主要面向需要产出苹果风格… | 8,660 | +1,081 | +14.2631% | +154.43 |
+| 5 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 103,669 | +8,145 | +8.5267% | +1163.57 |
+| 6 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 28,117 | +1,999 | +7.6537% | +285.57 |
+| 7 | [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) | 🟨 JavaScript | 汇总 AI 编程相关福利与资源，主要用于整理免费额度、优惠活动、试用渠道及常用工具清单，帮助开发者降低使用 AI 编程助… | 1,635 | +116 | +7.6366% | +16.57 |
+| 8 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | ⚙️ C++ | crossdesk 面向跨平台桌面端使用场景，从仓库命名来看，其目标通常是为 Windows、macOS、Linux 等… | 14,247 | +847 | +6.3209% | +135.52 |
+| 9 | [ithtelab/workbuddy-manager](https://github.com/ithtelab/workbuddy-manager) | 🐍 Python | workbuddy-manager 围绕“工作伙伴”或工作助手场景提供管理能力，主要用于集中管理、配置和调度多个工作助手… | 3,556 | +196 | +5.8333% | +28 |
+| 10 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 28,556 | +1,474 | +5.4427% | +210.57 |
+| 11 | [cbingb666/115master](https://github.com/cbingb666/115master) | 🔷 TypeScript | 面向 115 网盘用户的辅助工具项目，主要用于弥补官方客户端在批量操作、文件整理和日常管理上的不足，帮助用户更高效地处理… | 1,074 | +55 | +5.3974% | +0.63 |
+| 12 | [fancyboi999/goofish-cli](https://github.com/fancyboi999/goofish-cli) | 🐍 Python | goofish-cli 面向闲鱼（Goofish）的命令行使用场景，主要用于在终端中检索、浏览和查看二手商品相关信息，减… | 579 | +29 | +5.2727% | +4 |
+| 13 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 🟨 JavaScript | 面向 Antigravity2 的中文本地化项目，主要用于整理并提供中文翻译、汉化补丁或相关说明，帮助中文用户降低使用该… | 3,907 | +194 | +5.2249% | +27.71 |
+| 14 | [88lin/workbuddy-auto-signin](https://github.com/88lin/workbuddy-auto-signin) | 🐍 Python | workbuddy-auto-signin 面向 WorkBuddy 提供自动签到能力，主要用于减少每日手动打卡或签到带… | 3,190 | +151 | +4.9687% | +21.57 |
+| 15 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 49,857 | +2,295 | +4.8253% | +327.86 |
+| 16 | [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | ⚙️ C++ | 用于整理多个小规模应用，通常适合开发者作为个人工具集或练习项目参考。仓库以统一的命名方式汇集若干功能独立的子应用，便于单… | 8,909 | +377 | +4.4187% | +53.86 |
+| 17 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | 🟨 JavaScript | 辅助处理 Google 账号登录与验证环节中的二维码和短信验证码，通常用于自动化脚本、无图形界面的服务器或远程环境中完成… | 11,708 | +478 | +4.2565% | +68.29 |
+| 18 | [sqlpxc/airhand](https://github.com/sqlpxc/airhand) | 🦀 Rust | airhand 从命名看面向隔空手势交互，主要用于通过摄像头或传感器捕捉手部动作并转换为控制指令，适合无接触操作、互动展… | 2,594 | +105 | +4.2186% | +15 |
+| 19 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 🟨 JavaScript | citrolabs/ego-lite 面向轻量级使用场景，从命名看是 ego 相关项目的精简版本，重点在于减少依赖与集成… | 28,361 | +1,122 | +4.1191% | +160.29 |
+| 20 | [cv-cat/catbus](https://github.com/cv-cat/catbus) | 🔷 TypeScript | catbus 定位为轻量级消息总线/事件总线，主要用于应用内部模块之间的消息传递、事件通知与发布订阅，帮助解耦生产者和消… | 719 | +25 | +3.6023% | +3.7 |
 
 ## ⭐ Star 绝对增量 Top 20（最近 7 天）
 
@@ -74,26 +74,26 @@
 
 | # | 仓库 | 语言 | 描述 | 当前 ★ | Star 增量 | 增长率 | 日均 |
 |:-:|:-----|:----:|:-----|-------:|-------:|-------:|-----:|
-| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 103,350 | +8,145 | +8.5552% | +1163.57 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 502,305 | +7,117 | +1.4372% | +1016.71 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 215,009 | +6,854 | +3.2927% | +979.14 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 350,154 | +6,171 | +1.794% | +881.57 |
-| 5 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 25,445 | +4,426 | +21.0571% | +632.29 |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 273,716 | +3,904 | +1.4469% | +557.71 |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 296,404 | +3,460 | +1.1811% | +494.29 |
-| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🟨 JavaScript | 面向希望低成本试用大模型能力的开发者，该仓库围绕免费模型这一主题，提供可参考的配置与调用示例；仓库名中的 dsh 通常被… | 99,214 | +2,555 | +2.6433% | +365 |
-| 9 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | 221,217 | +2,409 | +1.101% | +344.14 |
-| 10 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 49,754 | +2,290 | +4.8247% | +327.14 |
-| 11 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | 347,002 | +2,139 | +0.6202% | +305.57 |
-| 12 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 28,040 | +2,054 | +7.9043% | +293.43 |
-| 13 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔷 TypeScript | Clash Verge Rev 是一款跨平台的 Clash 图形化客户端，基于 Tauri 开发，支持 Windows、… | 165,316 | +1,775 | +1.0854% | +253.57 |
-| 14 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🦀 Rust | cc-switch 是一款用于快速切换 AI 编程工具配置的命令行工具，主要面向 Claude Code、Codex 等… | 162,021 | +1,727 | +1.0774% | +246.71 |
-| 15 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 202,400 | +1,705 | +0.8495% | +243.57 |
-| 16 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🐍 Python | HelloGitHub 是一个面向编程爱好者的开源项目分享平台，每月定期整理并推荐 GitHub 上有趣、易上手的新鲜项… | 195,841 | +1,644 | +0.8466% | +234.86 |
-| 17 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | 135,938 | +1,549 | +1.1526% | +221.29 |
-| 18 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 233,692 | +1,519 | +0.6543% | +217 |
-| 19 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 28,501 | +1,494 | +5.5319% | +213.43 |
-| 20 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | ⚙️ C | 用于在电脑上实时镜像和控制 Android 设备的开源工具，通过 USB 或无线 ADB 连接，无需 root 权限。它… | 158,362 | +1,340 | +0.8534% | +191.43 |
+| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 103,669 | +8,145 | +8.5267% | +1163.57 |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 502,606 | +7,152 | +1.4435% | +1021.71 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 215,205 | +6,863 | +3.2941% | +980.43 |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 350,503 | +6,289 | +1.8271% | +898.43 |
+| 5 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 25,527 | +4,150 | +19.4134% | +592.86 |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 273,820 | +3,805 | +1.4092% | +543.57 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 296,557 | +3,533 | +1.2057% | +504.71 |
+| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🟨 JavaScript | 面向希望低成本试用大模型能力的开发者，该仓库围绕免费模型这一主题，提供可参考的配置与调用示例；仓库名中的 dsh 通常被… | 99,298 | +2,512 | +2.5954% | +358.86 |
+| 9 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | 221,302 | +2,415 | +1.1033% | +345 |
+| 10 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 49,857 | +2,295 | +4.8253% | +327.86 |
+| 11 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | 347,075 | +2,135 | +0.6189% | +305 |
+| 12 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 28,117 | +1,999 | +7.6537% | +285.57 |
+| 13 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔷 TypeScript | Clash Verge Rev 是一款跨平台的 Clash 图形化客户端，基于 Tauri 开发，支持 Windows、… | 165,407 | +1,807 | +1.1045% | +258.14 |
+| 14 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🦀 Rust | cc-switch 是一款用于快速切换 AI 编程工具配置的命令行工具，主要面向 Claude Code、Codex 等… | 162,092 | +1,748 | +1.0902% | +249.71 |
+| 15 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 202,455 | +1,717 | +0.8553% | +245.29 |
+| 16 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🐍 Python | HelloGitHub 是一个面向编程爱好者的开源项目分享平台，每月定期整理并推荐 GitHub 上有趣、易上手的新鲜项… | 195,917 | +1,644 | +0.8462% | +234.86 |
+| 17 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | 136,007 | +1,562 | +1.1618% | +223.14 |
+| 18 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 233,801 | +1,556 | +0.67% | +222.29 |
+| 19 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 28,556 | +1,474 | +5.4427% | +210.57 |
+| 20 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | ⚙️ C | 用于在电脑上实时镜像和控制 Android 设备的开源工具，通过 USB 或无线 ADB 连接，无需 root 权限。它… | 158,379 | +1,336 | +0.8507% | +190.86 |
 
 ## 🍴 Fork 增量 Top 20（最近 7 天）
 
@@ -101,26 +101,26 @@
 
 | # | 仓库 | 语言 | 描述 | 当前 🍴 | Fork 增量 | Fork 增长率 |
 |:-:|:-----|:----:|:-----|-------:|----------:|------------:|
-| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 17,351 | +1,107 | +6.8148% |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 120,305 | +1,106 | +0.9279% |
-| 3 | [is-a-dev/register](https://github.com/is-a-dev/register) | 🟨 JavaScript | 为开发者提供免费的子域名注册服务，通过 it's-a.dev 项目，任何人可申请一个以 .is-a.dev 结尾的专属子… | 38,762 | +922 | +2.4366% |
-| 4 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 62,461 | +848 | +1.3763% |
-| 5 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 📦 Other | 汇总整理 Model Context Protocol（MCP）服务器实现的资源清单，面向希望为 AI 助手、IDE 或… | 22,945 | +743 | +3.3465% |
-| 6 | [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 🟨 JavaScript | 汇总 dsh 相关插件与扩展资源的精选清单，按照 awesome 系列仓库的常见惯例，通常用于集中收录插件、工具、示例和… | 11,669 | +666 | +6.0529% |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 12,595 | +519 | +4.2978% |
-| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 29,696 | +479 | +1.6395% |
-| 9 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 37,284 | +460 | +1.2492% |
-| 10 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 2,354 | +376 | +19.0091% |
-| 11 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | 22,418 | +370 | +1.6782% |
-| 12 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 🐍 Python | 整理并分类收录了大量免费开放的公共 API 接口，涵盖音频、金融、游戏、新闻、天气等多个领域，并提供检索与筛选功能。开发… | 57,407 | +295 | +0.5165% |
-| 13 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 32,104 | +289 | +0.9084% |
-| 14 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 4,684 | +250 | +5.6382% |
-| 15 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 5,992 | +206 | +3.5603% |
-| 16 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 3,428 | +198 | +6.13% |
-| 17 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 15,519 | +176 | +1.1471% |
-| 18 | [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) | 🔷 TypeScript | LibreTV 是一个开源的轻量级在线影视聚合搜索与播放前端，主要用于自建影视资源站或家庭影音入口。它通常通过配置多个影… | 32,438 | +161 | +0.4988% |
-| 19 | [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 🐍 Python | CleanYourTV 面向智能电视和电视盒子的清理与维护场景，主要用于释放存储空间、清除应用缓存和冗余文件，帮助改善设… | 8,665 | +149 | +1.7496% |
-| 20 | [openai/codex](https://github.com/openai/codex) | 🦀 Rust | OpenAI 的 Codex 让开发者在终端中直接使用 AI 编码代理，它能够读取本地仓库，通过自然语言指令自动编写代码… | 21,974 | +147 | +0.6735% |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 120,364 | +1,116 | +0.9359% |
+| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 17,390 | +1,102 | +6.7657% |
+| 3 | [is-a-dev/register](https://github.com/is-a-dev/register) | 🟨 JavaScript | 为开发者提供免费的子域名注册服务，通过 it's-a.dev 项目，任何人可申请一个以 .is-a.dev 结尾的专属子… | 38,813 | +940 | +2.482% |
+| 4 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 62,499 | +851 | +1.3804% |
+| 5 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 📦 Other | 汇总整理 Model Context Protocol（MCP）服务器实现的资源清单，面向希望为 AI 助手、IDE 或… | 22,987 | +763 | +3.4332% |
+| 6 | [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 🟨 JavaScript | 汇总 dsh 相关插件与扩展资源的精选清单，按照 awesome 系列仓库的常见惯例，通常用于集中收录插件、工具、示例和… | 11,706 | +684 | +6.2058% |
+| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 12,609 | +517 | +4.2756% |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 29,717 | +467 | +1.5966% |
+| 9 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 37,298 | +456 | +1.2377% |
+| 10 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 2,364 | +366 | +18.3183% |
+| 11 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | 22,434 | +357 | +1.6171% |
+| 12 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 32,122 | +300 | +0.9427% |
+| 13 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 🐍 Python | 整理并分类收录了大量免费开放的公共 API 接口，涵盖音频、金融、游戏、新闻、天气等多个领域，并提供检索与筛选功能。开发… | 57,417 | +292 | +0.5112% |
+| 14 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 4,692 | +242 | +5.4382% |
+| 15 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 5,999 | +202 | +3.4846% |
+| 16 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 3,433 | +190 | +5.8588% |
+| 17 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 15,524 | +178 | +1.1599% |
+| 18 | [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) | 🔷 TypeScript | LibreTV 是一个开源的轻量级在线影视聚合搜索与播放前端，主要用于自建影视资源站或家庭影音入口。它通常通过配置多个影… | 32,446 | +158 | +0.4893% |
+| 19 | [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 🐍 Python | CleanYourTV 面向智能电视和电视盒子的清理与维护场景，主要用于释放存储空间、清除应用缓存和冗余文件，帮助改善设… | 8,669 | +149 | +1.7488% |
+| 20 | [tiann/KernelSU](https://github.com/tiann/KernelSU) | 🎯 Kotlin | 为 Android 设备提供基于内核的原生 Root 方案，通过内核模块直接在核心层运行，实现更隐蔽的权限管理和系统级定… | 5,619 | +148 | +2.7052% |
 
 ## 📈 日均 Star 增长 Top 20（最近 7 天）
 
@@ -128,26 +128,26 @@
 
 | # | 仓库 | 语言 | 描述 | 当前 ★ | Star 增量 | 增长率 | 日均 |
 |:-:|:-----|:----:|:-----|-------:|-------:|-------:|-----:|
-| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 103,350 | +8,145 | +8.5552% | +1163.57 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 502,305 | +7,117 | +1.4372% | +1016.71 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 215,009 | +6,854 | +3.2927% | +979.14 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 350,154 | +6,171 | +1.794% | +881.57 |
-| 5 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 25,445 | +4,426 | +21.0571% | +632.29 |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 273,716 | +3,904 | +1.4469% | +557.71 |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 296,404 | +3,460 | +1.1811% | +494.29 |
-| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🟨 JavaScript | 面向希望低成本试用大模型能力的开发者，该仓库围绕免费模型这一主题，提供可参考的配置与调用示例；仓库名中的 dsh 通常被… | 99,214 | +2,555 | +2.6433% | +365 |
-| 9 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | 221,217 | +2,409 | +1.101% | +344.14 |
-| 10 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 49,754 | +2,290 | +4.8247% | +327.14 |
-| 11 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | 347,002 | +2,139 | +0.6202% | +305.57 |
-| 12 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 28,040 | +2,054 | +7.9043% | +293.43 |
-| 13 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔷 TypeScript | Clash Verge Rev 是一款跨平台的 Clash 图形化客户端，基于 Tauri 开发，支持 Windows、… | 165,316 | +1,775 | +1.0854% | +253.57 |
-| 14 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🦀 Rust | cc-switch 是一款用于快速切换 AI 编程工具配置的命令行工具，主要面向 Claude Code、Codex 等… | 162,021 | +1,727 | +1.0774% | +246.71 |
-| 15 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 202,400 | +1,705 | +0.8495% | +243.57 |
-| 16 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🐍 Python | HelloGitHub 是一个面向编程爱好者的开源项目分享平台，每月定期整理并推荐 GitHub 上有趣、易上手的新鲜项… | 195,841 | +1,644 | +0.8466% | +234.86 |
-| 17 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | 135,938 | +1,549 | +1.1526% | +221.29 |
-| 18 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 233,692 | +1,519 | +0.6543% | +217 |
-| 19 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 28,501 | +1,494 | +5.5319% | +213.43 |
-| 20 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | ⚙️ C | 用于在电脑上实时镜像和控制 Android 设备的开源工具，通过 USB 或无线 ADB 连接，无需 root 权限。它… | 158,362 | +1,340 | +0.8534% | +191.43 |
+| 1 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 🔷 TypeScript | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希望在现代 Web 技术栈中获得更轻量编码体验的开… | 103,669 | +8,145 | +8.5267% | +1163.57 |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 502,606 | +7,152 | +1.4435% | +1021.71 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 215,205 | +6,863 | +3.2941% | +980.43 |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 350,503 | +6,289 | +1.8271% | +898.43 |
+| 5 | [langbot-app/LangBot](https://github.com/RockChinQ/LangBot) | 🐍 Python | LangBot 是一个开源的大语言模型智能助手框架，主要用于快速搭建可多平台接入的 AI 聊天机器人。它支持连接常见的大… | 25,527 | +4,150 | +19.4134% | +592.86 |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 273,820 | +3,805 | +1.4092% | +543.57 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 296,557 | +3,533 | +1.2057% | +504.71 |
+| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 🟨 JavaScript | 面向希望低成本试用大模型能力的开发者，该仓库围绕免费模型这一主题，提供可参考的配置与调用示例；仓库名中的 dsh 通常被… | 99,298 | +2,512 | +2.5954% | +358.86 |
+| 9 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | 221,302 | +2,415 | +1.1033% | +345 |
+| 10 | [yetone/magpie](https://github.com/yetone/magpie) | 🐹 Go | yetone/magpie 是独立开发者 yetone 名下的一个开源仓库，从作者以往的桌面端与编辑器插件类项目看，它更… | 49,857 | +2,295 | +4.8253% | +327.86 |
+| 11 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | 347,075 | +2,135 | +0.6189% | +305 |
+| 12 | [jub0t/Concat](https://github.com/jub0t/Concat) | 🦀 Rust | Concat 面向 Discord 社区的自建机器人场景，主要用于在服务器中提供命令响应、成员与消息管理以及日常互动等自… | 28,117 | +1,999 | +7.6537% | +285.57 |
+| 13 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔷 TypeScript | Clash Verge Rev 是一款跨平台的 Clash 图形化客户端，基于 Tauri 开发，支持 Windows、… | 165,407 | +1,807 | +1.1045% | +258.14 |
+| 14 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🦀 Rust | cc-switch 是一款用于快速切换 AI 编程工具配置的命令行工具，主要面向 Claude Code、Codex 等… | 162,092 | +1,748 | +1.0902% | +249.71 |
+| 15 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 202,455 | +1,717 | +0.8553% | +245.29 |
+| 16 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🐍 Python | HelloGitHub 是一个面向编程爱好者的开源项目分享平台，每月定期整理并推荐 GitHub 上有趣、易上手的新鲜项… | 195,917 | +1,644 | +0.8462% | +234.86 |
+| 17 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 🦀 Rust | RustDesk 是一款开源的远程桌面控制工具，用 Rust 语言开发，主要服务于需要安全、自托管解决方案的用户。它支持… | 136,007 | +1,562 | +1.1618% | +223.14 |
+| 18 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 233,801 | +1,556 | +0.67% | +222.29 |
+| 19 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 📦 Other | 汇集越狱相关资源的仓库，主要用于整理 iOS 设备越狱工具与教程，或收录大语言模型越狱提示词等绕过限制的内容；具体偏向需… | 28,556 | +1,474 | +5.4427% | +210.57 |
+| 20 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | ⚙️ C | 用于在电脑上实时镜像和控制 Android 设备的开源工具，通过 USB 或无线 ADB 连接，无需 root 权限。它… | 158,379 | +1,336 | +0.8507% | +190.86 |
 
 ## 🆕 新收录项目 Top 20（最近 7 天）
 
@@ -155,8 +155,7 @@
 
 | # | 仓库 | 语言 | 描述 | 当前 ★ | Star 增量 | 增长率 | 日均 |
 |:-:|:-----|:----:|:-----|-------:|-------:|-------:|-----:|
-| 1 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | ⚙️ C++ | crossdesk 面向跨平台桌面端使用场景，从仓库命名来看，其目标通常是为 Windows、macOS、Linux 等… | 14,211 | +811 | +6.0522% | +135.17 |
-| 2 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 🟨 JavaScript | 围绕 agy 相关场景整理的实用工具集合，把零散的小功能收敛到统一的工具入口，主要用于减少重复操作、简化日常任务处理。适… | 6,748 | +925 | +15.8853% | +132.14 |
+| 1 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | ⚙️ C++ | crossdesk 面向跨平台桌面端使用场景，从仓库命名来看，其目标通常是为 Windows、macOS、Linux 等… | 14,247 | +847 | +6.3209% | +135.52 |
 
 ## 🌐 语言趋势 Top 20（最近 7 天）
 
@@ -164,26 +163,26 @@
 
 | # | 语言 | 仓库数 | Star 总量 | Star 增量 | Fork 增量 | 日均增/库 |
 |:-:|:-----|------:|---------:|----------:|----------:|----------:|
-| 1 | 🔷 TypeScript | 189 | 5,393,839 | +33,254 | +2,243 | +25.1 |
-| 2 | 🐍 Python | 166 | 4,591,517 | +22,232 | +2,733 | +19.11 |
-| 3 | 🟨 JavaScript | 194 | 2,684,681 | +17,793 | +2,798 | +13.11 |
-| 4 | 🦀 Rust | 37 | 1,633,782 | +11,348 | +1,411 | +43.82 |
-| 5 | 🐹 Go | 109 | 2,098,722 | +7,358 | +645 | +9.66 |
-| 6 | 🐚 Shell | 57 | 1,224,557 | +6,913 | -29 | +17.33 |
-| 7 | 📦 Other | 99 | 2,301,003 | +5,947 | +1,274 | +8.59 |
-| 8 | 🎯 Kotlin | 37 | 613,945 | +4,925 | +671 | +19 |
-| 9 | ⚙️ C++ | 51 | 935,898 | +3,631 | +381 | +10.55 |
-| 10 | ⚙️ C | 53 | 1,028,973 | +3,020 | -38 | +8.15 |
-| 11 | ☕ Java | 54 | 761,385 | +2,027 | +324 | +5.36 |
-| 12 | 🎯 Dart | 8 | 225,566 | +1,766 | +117 | +31.58 |
-| 13 | 💜 C# | 49 | 666,989 | +1,641 | +103 | +4.78 |
-| 14 | 🌐 HTML | 25 | 257,505 | +1,250 | +160 | +7.16 |
-| 15 | 📦 Batchfile | 5 | 218,529 | +881 | +30 | +25.19 |
-| 16 | 🍎 Swift | 9 | 86,457 | +505 | +64 | +8.02 |
-| 17 | 🐘 PHP | 126 | 867,836 | +316 | +17 | +0.36 |
-| 18 | 📦 PowerShell | 5 | 85,516 | +264 | +2 | +7.53 |
-| 19 | 🌙 Lua | 7 | 108,375 | +237 | +10 | +4.82 |
-| 20 | 💚 Vue | 27 | 306,756 | +228 | -2 | +1.2 |
+| 1 | 🔷 TypeScript | 188 | 5,408,181 | +33,369 | +2,256 | +25.32 |
+| 2 | 🐍 Python | 175 | 4,615,088 | +21,842 | +2,758 | +17.81 |
+| 3 | 🟨 JavaScript | 192 | 2,705,041 | +17,686 | +2,822 | +13.17 |
+| 4 | 🦀 Rust | 37 | 1,634,291 | +11,337 | +1,362 | +43.77 |
+| 5 | 🐹 Go | 104 | 2,085,241 | +7,382 | +644 | +10.15 |
+| 6 | 🐚 Shell | 57 | 1,210,451 | +7,023 | -32 | +17.61 |
+| 7 | 📦 Other | 101 | 2,307,898 | +5,958 | +1,294 | +8.42 |
+| 8 | 🎯 Kotlin | 38 | 615,723 | +4,933 | +701 | +18.53 |
+| 9 | ⚙️ C++ | 48 | 907,885 | +3,646 | +400 | +11.14 |
+| 10 | ⚙️ C | 51 | 1,015,020 | +2,997 | -37 | +8.39 |
+| 11 | ☕ Java | 51 | 740,981 | +2,012 | +316 | +5.63 |
+| 12 | 🎯 Dart | 10 | 230,241 | +1,804 | +117 | +25.79 |
+| 13 | 💜 C# | 47 | 665,564 | +1,644 | +103 | +4.99 |
+| 14 | 🌐 HTML | 26 | 252,985 | +1,279 | +154 | +7.05 |
+| 15 | 📦 Batchfile | 4 | 218,419 | +871 | +27 | +31.13 |
+| 16 | 🍎 Swift | 8 | 83,370 | +592 | +77 | +10.57 |
+| 17 | 🐘 PHP | 124 | 846,770 | +310 | +14 | +0.36 |
+| 18 | 📦 PowerShell | 5 | 85,529 | +268 | +0 | +7.67 |
+| 19 | 💚 Vue | 27 | 306,361 | +240 | -9 | +1.29 |
+| 20 | 🌙 Lua | 7 | 108,384 | +233 | +9 | +4.71 |
 
 ## 🏆 Star 总量 Top 20
 
@@ -191,26 +190,26 @@
 
 | # | 仓库 | 语言 | 描述 | 当前 ★ | 近期增量 | 近期增长率 |
 |:-:|:-----|:----:|:-----|-------:|--------:|----------:|
-| 1 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 🐍 Python | 整理并分类收录了大量免费开放的公共 API 接口，涵盖音频、金融、游戏、新闻、天气等多个领域，并提供检索与筛选功能。开发… | 505,225 | +1,164 | +0.2309% |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 502,305 | +7,117 | +1.4372% |
-| 3 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 🐍 Python | 整理并持续更新海量免费编程学习资源的合集，涵盖多种语言和技术栈的电子书、教程、课程与在线材料，适合自学者、学生和开发者按… | 403,915 | +348 | +0.0862% |
-| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 🔷 TypeScript | 经典横版动作游戏《Claw》的开源兼容引擎，主要用于读取原版游戏数据文件，在现代操作系统上重新运行这款游戏。它重现了关卡… | 396,344 | +395 | +0.0998% |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 350,154 | +6,171 | +1.794% |
-| 6 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | 347,002 | +2,139 | +0.6202% |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 296,404 | +3,460 | +1.1811% |
-| 8 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 📦 Other | 用于汇总和传播关于互联网行业超时加班现象的信息，收录企业与开发者对“996”工作制的公开信、法律分析、媒体报道和抗议活动… | 277,215 | -19 | -0.0069% |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 273,716 | +3,904 | +1.4469% |
-| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 233,692 | +1,519 | +0.6543% |
-| 11 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | 221,217 | +2,409 | +1.101% |
-| 12 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 215,009 | +6,854 | +3.2927% |
-| 13 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 📦 Batchfile | 用于激活 Microsoft Windows 和 Office 的脚本集合，提供 HWID 数字许可证、KMS 等多种激… | 203,611 | +866 | +0.4271% |
-| 14 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 202,400 | +1,705 | +0.8495% |
-| 15 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🐍 Python | HelloGitHub 是一个面向编程爱好者的开源项目分享平台，每月定期整理并推荐 GitHub 上有趣、易上手的新鲜项… | 195,841 | +1,644 | +0.8466% |
-| 16 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 🦀 Rust | claw-code 是一个面向开发者的代码辅助工具，主要用于自动生成、补全和重构代码片段，帮助减少重复性编码工作。它通常… | 194,389 | -240 | -0.1233% |
-| 17 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🐚 Shell | 一个社区驱动的 Zsh 配置管理框架，用于简化终端环境搭建和日常使用。它内置数百个插件和主题，涵盖 Git 别名、语法高… | 191,286 | +82 | +0.0429% |
-| 18 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 🟨 JavaScript | Bootstrap 是用于快速构建响应式、移动优先的 Web 界面的主流前端框架，提供了一整套预设的 CSS 样式、栅格… | 175,207 | +24 | +0.0137% |
-| 19 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔷 TypeScript | Clash Verge Rev 是一款跨平台的 Clash 图形化客户端，基于 Tauri 开发，支持 Windows、… | 165,316 | +1,775 | +1.0854% |
-| 20 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🦀 Rust | cc-switch 是一款用于快速切换 AI 编程工具配置的命令行工具，主要面向 Claude Code、Codex 等… | 162,021 | +1,727 | +1.0774% |
+| 1 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 🐍 Python | 整理并分类收录了大量免费开放的公共 API 接口，涵盖音频、金融、游戏、新闻、天气等多个领域，并提供检索与筛选功能。开发… | 505,269 | +1,147 | +0.2275% |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | 🔷 TypeScript | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人项目或实验性代码仓库，主要用于沉淀特定技术方向的… | 502,606 | +7,152 | +1.4435% |
+| 3 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 🐍 Python | 整理并持续更新海量免费编程学习资源的合集，涵盖多种语言和技术栈的电子书、教程、课程与在线材料，适合自学者、学生和开发者按… | 403,926 | +342 | +0.0847% |
+| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 🔷 TypeScript | 经典横版动作游戏《Claw》的开源兼容引擎，主要用于读取原版游戏数据文件，在现代操作系统上重新运行这款游戏。它重现了关卡… | 396,351 | +387 | +0.0977% |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | 🐚 Shell | 面向 TypeScript 类型系统的技能练习项目，通常以一系列循序渐进的挑战题或实战题形式组织，内容涵盖泛型、条件类型… | 350,503 | +6,289 | +1.8271% |
+| 6 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 📦 Other | 用于汇总和推荐各类可自行部署的网络服务、软件与工具的精选清单，涵盖文件管理、媒体流、协作办公、密码管理、监控分析等数十个… | 347,075 | +2,135 | +0.6189% |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 🔷 TypeScript | deepseek-ai/deepseek-harness 面向 DeepSeek 模型的评测与实验流程，通常用于组织基准… | 296,557 | +3,533 | +1.2057% |
+| 8 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 📦 Other | 用于汇总和传播关于互联网行业超时加班现象的信息，收录企业与开发者对“996”工作制的公开信、法律分析、媒体报道和抗议活动… | 277,217 | -16 | -0.0058% |
+| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 🐍 Python | Hermes Agent 是 NousResearch 推出的智能体框架，主要用于构建基于大型语言模型的自主任务执行系统… | 273,820 | +3,805 | +1.4092% |
+| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 🦀 Rust | opencode 是一个面向终端环境的 AI 编码助手，旨在让开发者无需离开命令行即可获得代码生成、补全和调试支持。它适… | 233,801 | +1,556 | +0.67% |
+| 11 | [firecrawl/firecrawl](https://github.com/mendableai/firecrawl) | 🔷 TypeScript | Firecrawl 是一个开源的网页抓取与内容提取工具，专门用于将任意网站转换为干净的 Markdown 或结构化 JS… | 221,302 | +2,415 | +1.1033% |
+| 12 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 🟨 JavaScript | ponytail 的具体用途仅凭仓库名称难以可靠判断，目前缺少可验证的项目描述信息；通常需要结合 README、源码结构… | 215,205 | +6,863 | +3.2941% |
+| 13 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 📦 Batchfile | 用于激活 Microsoft Windows 和 Office 的脚本集合，提供 HWID 数字许可证、KMS 等多种激… | 203,647 | +859 | +0.4236% |
+| 14 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 🐍 Python | 用于将多种常见文件格式批量转换为 Markdown 文本，包括 Word、Excel、PowerPoint、PDF、图片… | 202,455 | +1,717 | +0.8553% |
+| 15 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 🐍 Python | HelloGitHub 是一个面向编程爱好者的开源项目分享平台，每月定期整理并推荐 GitHub 上有趣、易上手的新鲜项… | 195,917 | +1,644 | +0.8462% |
+| 16 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 🦀 Rust | claw-code 是一个面向开发者的代码辅助工具，主要用于自动生成、补全和重构代码片段，帮助减少重复性编码工作。它通常… | 194,378 | -252 | -0.1295% |
+| 17 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🐚 Shell | 一个社区驱动的 Zsh 配置管理框架，用于简化终端环境搭建和日常使用。它内置数百个插件和主题，涵盖 Git 别名、语法高… | 191,297 | +93 | +0.0486% |
+| 18 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 🟨 JavaScript | Bootstrap 是用于快速构建响应式、移动优先的 Web 界面的主流前端框架，提供了一整套预设的 CSS 样式、栅格… | 175,211 | +28 | +0.016% |
+| 19 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 🔷 TypeScript | Clash Verge Rev 是一款跨平台的 Clash 图形化客户端，基于 Tauri 开发，支持 Windows、… | 165,407 | +1,807 | +1.1045% |
+| 20 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 🦀 Rust | cc-switch 是一款用于快速切换 AI 编程工具配置的命令行工具，主要面向 Claude Code、Codex 等… | 162,092 | +1,748 | +1.0902% |
 
 ## 📉 Star 负增长 Top 20（最近 7 天）
 
@@ -218,26 +217,26 @@
 
 | # | 仓库 | 语言 | 描述 | 当前 ★ | Star 变化 | 增长率 | 日均 |
 |:-:|:-----|:----:|:-----|-------:|-------:|-------:|-----:|
-| 1 | [123panNextGen/123pan](https://github.com/123panNextGen/123pan) | 🐍 Python | 123panNextGen/123pan 为 123 云盘用户提供非官方客户端与扩展功能，主要解决官方客户端功能受限或使… | 607 | -8 | -1.3008% | -1.14 |
-| 2 | [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) | 🟨 JavaScript | 用于为商汤 SenseNova 大模型提供可复用的技能定义与示例，帮助开发者扩展模型的工具调用和任务执行能力。该仓库通常… | 6,096 | -53 | -0.8619% | -6.84 |
+| 1 | [123panNextGen/123pan](https://github.com/123panNextGen/123pan) | 🐍 Python | 123panNextGen/123pan 为 123 云盘用户提供非官方客户端与扩展功能，主要解决官方客户端功能受限或使… | 605 | -10 | -1.626% | -1.38 |
+| 2 | [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) | 🟨 JavaScript | 用于为商汤 SenseNova 大模型提供可复用的技能定义与示例，帮助开发者扩展模型的工具调用和任务执行能力。该仓库通常… | 6,097 | -52 | -0.8457% | -6.5 |
 | 3 | [cx9208/Linux-NetSpeed](https://github.com/cx9208/Linux-NetSpeed) | ⚙️ C | 用于 Linux 服务器网络加速，主要针对内核 TCP 拥塞控制算法进行优化，集成了包括 BBR 在内的多种加速方案，同… | 619 | -3 | -0.4823% | -0.26 |
 | 4 | [xausky/DockerRegisterCloud](https://github.com/xausky/DockerRegisterCloud) | 🎯 Dart | 用于搭建和管理 Docker 私有镜像仓库的云端工具，主要面向需要集中存储、分发和访问控制容器镜像的开发团队或部署环境。… | 649 | -3 | -0.4601% | -0.11 |
 | 5 | [guanguans/music-dl](https://github.com/guanguans/music-dl) | 🐘 PHP | 用于在命令行中搜索并下载音乐，支持按歌曲名、歌手或专辑进行查询，并聚合多个音乐源的结果。用户可以选择目标歌曲直接下载，适… | 769 | -3 | -0.3886% | -0.44 |
 | 6 | [mubaidr/vite-vue3-browser-extension-v3](https://github.com/mubaidr/vite-vue3-browser-extension-v3) | 💚 Vue | 用于快速搭建基于 Vue 3 和 Manifest V3 的浏览器扩展应用，集成 Vite 提供开发服务器与打包能力，适… | 788 | -3 | -0.3793% | -0.21 |
 | 7 | [Th3-822/rapidleech](https://github.com/Th3-822/rapidleech) | 🐘 PHP | 用于搭建基于Web的远程文件下载管理工具，利用PHP在服务器端处理各类文件托管链接。核心功能是从多个主流文件托管服务批量… | 593 | -2 | -0.3361% | -0.1 |
-| 8 | [lsd-rs/lsd](https://github.com/lsd-rs/lsd) | 🦀 Rust | 为 ls 命令提供现代化替代方案，用丰富的色彩、文件类型图标和清晰的排版增强目录浏览体验，同时兼容常见的 ls 参数与排… | 16,399 | -54 | -0.3282% | -7.71 |
+| 8 | [lsd-rs/lsd](https://github.com/lsd-rs/lsd) | 🦀 Rust | 为 ls 命令提供现代化替代方案，用丰富的色彩、文件类型图标和清晰的排版增强目录浏览体验，同时兼容常见的 ls 参数与排… | 16,400 | -54 | -0.3282% | -7.71 |
 | 9 | [boypt/simple-torrent](https://github.com/boypt/simple-torrent) | 🐹 Go | 简单的BitTorrent下载客户端，以自托管方式运行并提供Web控制界面，便于在服务器或NAS上远程添加和管理种子下载… | 968 | -3 | -0.309% | -0.18 |
 | 10 | [MicrosoftEdge/WebView2Samples](https://github.com/MicrosoftEdge/WebView2Samples) | ⚙️ C++ | 微软官方提供的 WebView2 示例代码集合，用 Edge Chromium 引擎在原生应用（Win32、WPF、Wi… | 1,041 | -3 | -0.2874% | -0.29 |
-| 11 | [jqlang/jq](https://github.com/jqlang/jq) | ⚙️ C | jq 是一款轻量级命令行 JSON 处理工具，具备强大的过滤、查询、变换能力，能够从复杂嵌套的 JSON 数据中精准提取… | 36,609 | -103 | -0.2806% | -14.71 |
-| 12 | [yclown/ql_jd_cookie](https://github.com/yclown/ql_jd_cookie) | 💜 C# | 用于管理青龙面板中的京东账号 Cookie，帮助用户自动同步、更新或转换京东登录凭证，解决京东 Cookie 频繁过期导… | 724 | -2 | -0.2755% | -0.31 |
-| 13 | [Super-Badmen-Viper/NSMusicS](https://github.com/Super-Badmen-Viper/NSMusicS) | 💚 Vue | NSMusicS 是一个开源的音乐播放与管理项目，主要解决音乐资源的组织与播放问题，适合用来搭建个人音乐库、管理本地音频… | 2,227 | -6 | -0.2687% | -0.83 |
-| 14 | [helloxz/zdir](https://github.com/helloxz/zdir) | 🐹 Go | zdir 是一款轻量级的文件目录列表程序，主要用于在服务器上快速搭建文件分享和浏览页面。它支持目录索引、文件在线预览、搜… | 1,532 | -4 | -0.2604% | -0.42 |
-| 15 | [TeamPGM/PagerMaid-Pyro](https://github.com/TeamPGM/PagerMaid-Pyro) | 🐍 Python | 基于 Pyrogram 开发的 Telegram 个人账户机器人，为 Telegram 客户端提供自动化管理能力。主要处… | 814 | -2 | -0.2451% | -0.22 |
-| 16 | [0x676e67/ninja](https://github.com/0x676e67/ninja) | 🦀 Rust | Ninja是一个以速度为核心设计的构建工具，用于高效管理软件项目的编译和链接任务。它依靠简单的规则文件描述依赖关系，通过… | 1,666 | -4 | -0.2395% | -0.57 |
-| 17 | [annnhan/ReRes](https://github.com/annnhan/ReRes) | 🟨 JavaScript | 用于前端开发和调试的浏览器扩展，可将页面发出的资源请求重定向到指定地址，常用于替换JavaScript、CSS、图片或接… | 849 | -2 | -0.235% | -0.23 |
-| 18 | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 📦 Other | 用于采集主流社交媒体平台公开数据的爬虫工具，目前支持小红书、抖音、快手、B站、微博等多个平台，能够抓取帖子、评论、用户信… | 71,912 | -165 | -0.2289% | -23.57 |
-| 19 | [FanchangWang/allinone_format](https://github.com/FanchangWang/allinone_format) | 🐘 PHP | allinone_format 是一个面向多格式数据统一处理与转换的实用工具库，主要用于解决日常开发中常见的文件格式或数… | 890 | -2 | -0.2242% | -0.29 |
-| 20 | [yhan219/navicat_reset_mac](https://github.com/yhan219/navicat_reset_mac) | 📦 Other | 用于在macOS系统上重置Navicat数据库管理工具的试用期，通过清理本地授权或配置文件使软件恢复到可再次试用的状态，… | 2,326 | -5 | -0.2145% | -0.74 |
+| 11 | [jqlang/jq](https://github.com/jqlang/jq) | ⚙️ C | jq 是一款轻量级命令行 JSON 处理工具，具备强大的过滤、查询、变换能力，能够从复杂嵌套的 JSON 数据中精准提取… | 36,609 | -104 | -0.2833% | -15.41 |
+| 12 | [Super-Badmen-Viper/NSMusicS](https://github.com/Super-Badmen-Viper/NSMusicS) | 💚 Vue | NSMusicS 是一个开源的音乐播放与管理项目，主要解决音乐资源的组织与播放问题，适合用来搭建个人音乐库、管理本地音频… | 2,227 | -6 | -0.2687% | -0.83 |
+| 13 | [helloxz/zdir](https://github.com/helloxz/zdir) | 🐹 Go | zdir 是一款轻量级的文件目录列表程序，主要用于在服务器上快速搭建文件分享和浏览页面。它支持目录索引、文件在线预览、搜… | 1,532 | -4 | -0.2604% | -0.42 |
+| 14 | [TeamPGM/PagerMaid-Pyro](https://github.com/TeamPGM/PagerMaid-Pyro) | 🐍 Python | 基于 Pyrogram 开发的 Telegram 个人账户机器人，为 Telegram 客户端提供自动化管理能力。主要处… | 814 | -2 | -0.2451% | -0.22 |
+| 15 | [0x676e67/ninja](https://github.com/0x676e67/ninja) | 🦀 Rust | Ninja是一个以速度为核心设计的构建工具，用于高效管理软件项目的编译和链接任务。它依靠简单的规则文件描述依赖关系，通过… | 1,666 | -4 | -0.2395% | -0.57 |
+| 16 | [FanchangWang/allinone_format](https://github.com/FanchangWang/allinone_format) | 🐘 PHP | allinone_format 是一个面向多格式数据统一处理与转换的实用工具库，主要用于解决日常开发中常见的文件格式或数… | 890 | -2 | -0.2242% | -0.29 |
+| 17 | [wahyd4/aria2-ariang-x-docker-compose](https://github.com/wahyd4/aria2-ariang-x-docker-compose) | 📦 Other | 用于在服务器或 NAS 上快速搭建离线下载服务，主要通过 Docker Compose 编排 Aria2 下载引擎和 A… | 1,806 | -4 | -0.221% | -0.31 |
+| 18 | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 📦 Other | 用于采集主流社交媒体平台公开数据的爬虫工具，目前支持小红书、抖音、快手、B站、微博等多个平台，能够抓取帖子、评论、用户信… | 71,911 | -159 | -0.2206% | -22.71 |
+| 19 | [yhan219/navicat_reset_mac](https://github.com/yhan219/navicat_reset_mac) | 📦 Other | 用于在macOS系统上重置Navicat数据库管理工具的试用期，通过清理本地授权或配置文件使软件恢复到可再次试用的状态，… | 2,326 | -5 | -0.2145% | -0.74 |
+| 20 | [myxuchangbin/dnsmasq_sniproxy_install](https://github.com/myxuchangbin/dnsmasq_sniproxy_install) | 🐚 Shell | 提供一键部署 dnsmasq 和 sniproxy 的安装脚本，用于搭建基于域名的 DNS 解析与 TLS 代理转发环境… | 1,431 | -3 | -0.2092% | -0.34 |
 
 ---
 
