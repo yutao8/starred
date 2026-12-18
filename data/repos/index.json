@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-18 06:00:19",
+    "updated_at": "2026-12-18 12:00:19",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -830,7 +830,8 @@
         "2026121712": true,
         "2026121718": true,
         "2026121800": true,
-        "2026121806": true
+        "2026121806": true,
+        "2026121812": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7372,7 +7373,10 @@
         "crossdesk": 720999514,
         "720999514": 720999514,
         "voltagent\/claude-code-skills": 1084853233,
-        "claude-code-skills": 1084853233
+        "claude-code-skills": 1084853233,
+        "wangnov\/codex-app-manager": 1260027086,
+        "codex-app-manager": 1260027086,
+        "1260027086": 1260027086
     },
     "repos_meta": {
         "13491895": {
@@ -18234,7 +18238,12 @@
             "id": 720999514,
             "full_name": "kunkundi\/crossdesk",
             "file": "data\/repos\/720999514.json"
+        },
+        "1260027086": {
+            "id": 1260027086,
+            "full_name": "Wangnov\/Codex-App-Manager",
+            "file": "data\/repos\/1260027086.json"
         }
     },
-    "snapshot_count": 829
+    "snapshot_count": 830
 }
