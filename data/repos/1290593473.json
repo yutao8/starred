@@ -1,0 +1,29 @@
+{
+    "status": "success",
+    "repo": {
+        "id": 1290593473,
+        "full_name": "shvartzj1\/jetkvm-mcp",
+        "name": "jetkvm-mcp",
+        "html_url": "https:\/\/github.com\/shvartzj1\/jetkvm-mcp",
+        "language": "Python",
+        "description": "把 JetKVM 远程 KVM 设备接入 MCP 生态的桥接服务，让支持 Model Context Protocol 的 AI 助手能够通过标准工具调用控制真实机器，常见用途包括远程开关机、发送键盘鼠标操作、查看屏幕状态以及完成基础运维操作。通常适合需要让大模型直接操作物理机或无人值守设备的场景，例如远程故障处理、实验室机器管理、自动化测试环境操作。该项目依赖 JetKVM 的远程访问能力与 MCP 客户端配置，具体支持的操作和参数需参考仓库说明。"
+    },
+    "summary": {
+        "initial_stars": 39,
+        "current_stars": 39,
+        "star_diff": 0,
+        "growth_rate": 0,
+        "first_seen": "2026-12-18 18:00",
+        "last_seen": "2026-12-18 18:00",
+        "data_points_count": 1
+    },
+    "history": [
+        {
+            "date": "2026-12-18 18:00",
+            "timestamp": 1797588000,
+            "stars": 39,
+            "forks": 11,
+            "file": "data\/dist\/2026121818\/starList.public.json"
+        }
+    ]
+}

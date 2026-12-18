@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-18 12:00:19",
+    "updated_at": "2026-12-18 18:00:23",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -831,7 +831,8 @@
         "2026121718": true,
         "2026121800": true,
         "2026121806": true,
-        "2026121812": true
+        "2026121812": true,
+        "2026121818": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7376,7 +7377,13 @@
         "claude-code-skills": 1084853233,
         "wangnov\/codex-app-manager": 1260027086,
         "codex-app-manager": 1260027086,
-        "1260027086": 1260027086
+        "1260027086": 1260027086,
+        "barry-ran\/quickdesk": 1135556220,
+        "quickdesk": 1135556220,
+        "1135556220": 1135556220,
+        "shvartzj1\/jetkvm-mcp": 1290593473,
+        "jetkvm-mcp": 1290593473,
+        "1290593473": 1290593473
     },
     "repos_meta": {
         "13491895": {
@@ -18243,7 +18250,17 @@
             "id": 1260027086,
             "full_name": "Wangnov\/Codex-App-Manager",
             "file": "data\/repos\/1260027086.json"
+        },
+        "1135556220": {
+            "id": 1135556220,
+            "full_name": "barry-ran\/QuickDesk",
+            "file": "data\/repos\/1135556220.json"
+        },
+        "1290593473": {
+            "id": 1290593473,
+            "full_name": "shvartzj1\/jetkvm-mcp",
+            "file": "data\/repos\/1290593473.json"
         }
     },
-    "snapshot_count": 830
+    "snapshot_count": 831
 }
