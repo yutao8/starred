@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-19 06:00:20",
+    "updated_at": "2026-12-19 12:00:22",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -834,7 +834,8 @@
         "2026121812": true,
         "2026121818": true,
         "2026121900": true,
-        "2026121906": true
+        "2026121906": true,
+        "2026121912": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7385,7 +7386,10 @@
         "1135556220": 1135556220,
         "shvartzj1\/jetkvm-mcp": 1290593473,
         "jetkvm-mcp": 1290593473,
-        "1290593473": 1290593473
+        "1290593473": 1290593473,
+        "snakem982\/pandora-box": 715654254,
+        "pandora-box": 715654254,
+        "715654254": 715654254
     },
     "repos_meta": {
         "13491895": {
@@ -18262,7 +18266,12 @@
             "id": 1290593473,
             "full_name": "shvartzj1\/jetkvm-mcp",
             "file": "data\/repos\/1290593473.json"
+        },
+        "715654254": {
+            "id": 715654254,
+            "full_name": "snakem982\/Pandora-Box",
+            "file": "data\/repos\/715654254.json"
         }
     },
-    "snapshot_count": 833
+    "snapshot_count": 834
 }
