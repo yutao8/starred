@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-20 06:00:18",
+    "updated_at": "2026-12-20 12:00:22",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -838,7 +838,8 @@
         "2026121912": true,
         "2026121918": true,
         "2026122000": true,
-        "2026122006": true
+        "2026122006": true,
+        "2026122012": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7394,7 +7395,13 @@
         "pandora-box": 715654254,
         "715654254": 715654254,
         "agentphone-ai\/skills": 1182634099,
-        "1182634099": 1182634099
+        "1182634099": 1182634099,
+        "sourcegit-org\/sourcegit": 425837195,
+        "sourcegit": 425837195,
+        "425837195": 425837195,
+        "xinvxueyuan\/rebased-zh": 1447865703,
+        "rebased-zh": 1447865703,
+        "1447865703": 1447865703
     },
     "repos_meta": {
         "13491895": {
@@ -18281,7 +18288,17 @@
             "id": 1182634099,
             "full_name": "AgentPhone-AI\/skills",
             "file": "data\/repos\/1182634099.json"
+        },
+        "425837195": {
+            "id": 425837195,
+            "full_name": "sourcegit-org\/sourcegit",
+            "file": "data\/repos\/425837195.json"
+        },
+        "1447865703": {
+            "id": 1447865703,
+            "full_name": "xinvxueyuan\/rebased-zh",
+            "file": "data\/repos\/1447865703.json"
         }
     },
-    "snapshot_count": 837
+    "snapshot_count": 838
 }
