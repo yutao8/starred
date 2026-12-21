@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-21 18:00:18",
+    "updated_at": "2026-12-22 00:00:21",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -844,7 +844,8 @@
         "2026122100": true,
         "2026122106": true,
         "2026122112": true,
-        "2026122118": true
+        "2026122118": true,
+        "2026122200": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7406,7 +7407,10 @@
         "425837195": 425837195,
         "xinvxueyuan\/rebased-zh": 1447865703,
         "rebased-zh": 1447865703,
-        "1447865703": 1447865703
+        "1447865703": 1447865703,
+        "guangyiding\/oppo-pad-mini-macos-release": 1499332805,
+        "oppo-pad-mini-macos-release": 1499332805,
+        "1499332805": 1499332805
     },
     "repos_meta": {
         "13491895": {
@@ -18303,7 +18307,12 @@
             "id": 1447865703,
             "full_name": "xinvxueyuan\/rebased-zh",
             "file": "data\/repos\/1447865703.json"
+        },
+        "1499332805": {
+            "id": 1499332805,
+            "full_name": "GuangYiDing\/OPPO-Pad-Mini-macOS-Release",
+            "file": "data\/repos\/1499332805.json"
         }
     },
-    "snapshot_count": 843
+    "snapshot_count": 844
 }
