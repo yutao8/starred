@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-24 12:00:21",
+    "updated_at": "2026-12-24 18:00:20",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -855,7 +855,8 @@
         "2026122318": true,
         "2026122400": true,
         "2026122406": true,
-        "2026122412": true
+        "2026122412": true,
+        "2026122418": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7428,7 +7429,10 @@
         "1006414368": 1006414368,
         "miaom9897-pixel\/opencut-zh-desktop": 1262097898,
         "opencut-zh-desktop": 1262097898,
-        "1262097898": 1262097898
+        "1262097898": 1262097898,
+        "stablyai\/orca": 1183888342,
+        "orca": 1183888342,
+        "1183888342": 1183888342
     },
     "repos_meta": {
         "13491895": {
@@ -18345,7 +18349,12 @@
             "id": 1262097898,
             "full_name": "miaom9897-pixel\/opencut-zh-desktop",
             "file": "data\/repos\/1262097898.json"
+        },
+        "1183888342": {
+            "id": 1183888342,
+            "full_name": "stablyai\/orca",
+            "file": "data\/repos\/1183888342.json"
         }
     },
-    "snapshot_count": 854
+    "snapshot_count": 855
 }
