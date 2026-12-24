@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-24 06:00:19",
+    "updated_at": "2026-12-24 12:00:21",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -854,7 +854,8 @@
         "2026122312": true,
         "2026122318": true,
         "2026122400": true,
-        "2026122406": true
+        "2026122406": true,
+        "2026122412": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7421,7 +7422,13 @@
         "oppo-pad-mini-macos-release": 1499332805,
         "1499332805": 1499332805,
         "chenhg5\/linker": 1478016664,
-        "1478016664": 1478016664
+        "1478016664": 1478016664,
+        "opencut-app\/opencut": 1006414368,
+        "opencut": 1006414368,
+        "1006414368": 1006414368,
+        "miaom9897-pixel\/opencut-zh-desktop": 1262097898,
+        "opencut-zh-desktop": 1262097898,
+        "1262097898": 1262097898
     },
     "repos_meta": {
         "13491895": {
@@ -18328,7 +18335,17 @@
             "id": 1478016664,
             "full_name": "chenhg5\/linker",
             "file": "data\/repos\/1478016664.json"
+        },
+        "1006414368": {
+            "id": 1006414368,
+            "full_name": "OpenCut-app\/OpenCut",
+            "file": "data\/repos\/1006414368.json"
+        },
+        "1262097898": {
+            "id": 1262097898,
+            "full_name": "miaom9897-pixel\/opencut-zh-desktop",
+            "file": "data\/repos\/1262097898.json"
         }
     },
-    "snapshot_count": 853
+    "snapshot_count": 854
 }
