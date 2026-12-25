@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-25 18:00:18",
+    "updated_at": "2026-12-26 00:00:23",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -860,7 +860,8 @@
         "2026122500": true,
         "2026122506": true,
         "2026122512": true,
-        "2026122518": true
+        "2026122518": true,
+        "2026122600": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7439,7 +7440,10 @@
         "1183888342": 1183888342,
         "thysrael\/horizon": 1162410458,
         "horizon": 1162410458,
-        "1162410458": 1162410458
+        "1162410458": 1162410458,
+        "xy-tuoren\/agy-family": 1476475089,
+        "agy-family": 1476475089,
+        "1476475089": 1476475089
     },
     "repos_meta": {
         "13491895": {
@@ -18366,7 +18370,12 @@
             "id": 1162410458,
             "full_name": "Thysrael\/Horizon",
             "file": "data\/repos\/1162410458.json"
+        },
+        "1476475089": {
+            "id": 1476475089,
+            "full_name": "xy-tuoren\/agy-family",
+            "file": "data\/repos\/1476475089.json"
         }
     },
-    "snapshot_count": 859
+    "snapshot_count": 860
 }
