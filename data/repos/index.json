@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-26 12:00:20",
+    "updated_at": "2026-12-26 18:00:22",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -863,7 +863,8 @@
         "2026122518": true,
         "2026122600": true,
         "2026122606": true,
-        "2026122612": true
+        "2026122612": true,
+        "2026122618": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7457,7 +7458,26 @@
         "191902863": 191902863,
         "pdone\/lx-music-source": 888865009,
         "lx-music-source": 888865009,
-        "888865009": 888865009
+        "888865009": 888865009,
+        "smartdns\/smartdns": 130578889,
+        "hanliang97\/matrixmedia": 1187686777,
+        "matrixmedia": 1187686777,
+        "1187686777": 1187686777,
+        "thisnick\/agent-wechat": 1147188851,
+        "agent-wechat": 1147188851,
+        "1147188851": 1147188851,
+        "nexu-io\/opengame": 1471624301,
+        "opengame": 1471624301,
+        "1471624301": 1471624301,
+        "422658476\/mpv-easy-player": 126831020,
+        "mpv-easy-player": 126831020,
+        "126831020": 126831020,
+        "huynhsontung\/screenbox": 447153396,
+        "screenbox": 447153396,
+        "447153396": 447153396,
+        "hunlongyu\/zy-player": 224362151,
+        "zy-player": 224362151,
+        "224362151": 224362151
     },
     "repos_meta": {
         "13491895": {
@@ -13612,7 +13632,7 @@
         },
         "130578889": {
             "id": 130578889,
-            "full_name": "pymumu\/smartdns",
+            "full_name": "smartdns\/smartdns",
             "file": "data\/repos\/130578889.json"
         },
         "47057247": {
@@ -18409,7 +18429,37 @@
             "id": 888865009,
             "full_name": "pdone\/lx-music-source",
             "file": "data\/repos\/888865009.json"
+        },
+        "1187686777": {
+            "id": 1187686777,
+            "full_name": "hanliang97\/MatrixMedia",
+            "file": "data\/repos\/1187686777.json"
+        },
+        "1147188851": {
+            "id": 1147188851,
+            "full_name": "thisnick\/agent-wechat",
+            "file": "data\/repos\/1147188851.json"
+        },
+        "1471624301": {
+            "id": 1471624301,
+            "full_name": "nexu-io\/opengame",
+            "file": "data\/repos\/1471624301.json"
+        },
+        "126831020": {
+            "id": 126831020,
+            "full_name": "422658476\/MPV-EASY-Player",
+            "file": "data\/repos\/126831020.json"
+        },
+        "447153396": {
+            "id": 447153396,
+            "full_name": "huynhsontung\/Screenbox",
+            "file": "data\/repos\/447153396.json"
+        },
+        "224362151": {
+            "id": 224362151,
+            "full_name": "Hunlongyu\/ZY-Player",
+            "file": "data\/repos\/224362151.json"
         }
     },
-    "snapshot_count": 862
+    "snapshot_count": 863
 }
