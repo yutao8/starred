@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-26 18:00:22",
+    "updated_at": "2026-12-27 00:00:22",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -864,7 +864,8 @@
         "2026122600": true,
         "2026122606": true,
         "2026122612": true,
-        "2026122618": true
+        "2026122618": true,
+        "2026122700": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7477,7 +7478,10 @@
         "447153396": 447153396,
         "hunlongyu\/zy-player": 224362151,
         "zy-player": 224362151,
-        "224362151": 224362151
+        "224362151": 224362151,
+        "qwenaudio\/cosyvoice": 823430322,
+        "cosyvoice": 823430322,
+        "823430322": 823430322
     },
     "repos_meta": {
         "13491895": {
@@ -18459,7 +18463,12 @@
             "id": 224362151,
             "full_name": "Hunlongyu\/ZY-Player",
             "file": "data\/repos\/224362151.json"
+        },
+        "823430322": {
+            "id": 823430322,
+            "full_name": "QwenAudio\/CosyVoice",
+            "file": "data\/repos\/823430322.json"
         }
     },
-    "snapshot_count": 863
+    "snapshot_count": 864
 }
