@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-26 06:00:18",
+    "updated_at": "2026-12-26 12:00:20",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -862,7 +862,8 @@
         "2026122512": true,
         "2026122518": true,
         "2026122600": true,
-        "2026122606": true
+        "2026122606": true,
+        "2026122612": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7444,7 +7445,19 @@
         "1162410458": 1162410458,
         "xy-tuoren\/agy-family": 1476475089,
         "agy-family": 1476475089,
-        "1476475089": 1476475089
+        "1476475089": 1476475089,
+        "soulsilent\/genesis_mcp": 1473139983,
+        "genesis_mcp": 1473139983,
+        "1473139983": 1473139983,
+        "charlespikachu\/musicdl": 138796422,
+        "musicdl": 138796422,
+        "138796422": 138796422,
+        "yin-hongwei\/music-website": 191902863,
+        "music-website": 191902863,
+        "191902863": 191902863,
+        "pdone\/lx-music-source": 888865009,
+        "lx-music-source": 888865009,
+        "888865009": 888865009
     },
     "repos_meta": {
         "13491895": {
@@ -18376,7 +18389,27 @@
             "id": 1476475089,
             "full_name": "xy-tuoren\/agy-family",
             "file": "data\/repos\/1476475089.json"
+        },
+        "1473139983": {
+            "id": 1473139983,
+            "full_name": "Soulsilent\/genesis_mcp",
+            "file": "data\/repos\/1473139983.json"
+        },
+        "138796422": {
+            "id": 138796422,
+            "full_name": "CharlesPikachu\/musicdl",
+            "file": "data\/repos\/138796422.json"
+        },
+        "191902863": {
+            "id": 191902863,
+            "full_name": "Yin-Hongwei\/music-website",
+            "file": "data\/repos\/191902863.json"
+        },
+        "888865009": {
+            "id": 888865009,
+            "full_name": "pdone\/lx-music-source",
+            "file": "data\/repos\/888865009.json"
         }
     },
-    "snapshot_count": 861
+    "snapshot_count": 862
 }
