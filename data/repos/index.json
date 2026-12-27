@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-27 06:00:17",
+    "updated_at": "2026-12-27 12:00:22",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -866,7 +866,8 @@
         "2026122612": true,
         "2026122618": true,
         "2026122700": true,
-        "2026122706": true
+        "2026122706": true,
+        "2026122712": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7482,7 +7483,10 @@
         "224362151": 224362151,
         "qwenaudio\/cosyvoice": 823430322,
         "cosyvoice": 823430322,
-        "823430322": 823430322
+        "823430322": 823430322,
+        "ccch1mneyyy\/dsh-go": 1432967563,
+        "dsh-go": 1432967563,
+        "1432967563": 1432967563
     },
     "repos_meta": {
         "13491895": {
@@ -18469,7 +18473,12 @@
             "id": 823430322,
             "full_name": "QwenAudio\/CosyVoice",
             "file": "data\/repos\/823430322.json"
+        },
+        "1432967563": {
+            "id": 1432967563,
+            "full_name": "ccch1mneyyy\/dsh-Go",
+            "file": "data\/repos\/1432967563.json"
         }
     },
-    "snapshot_count": 865
+    "snapshot_count": 866
 }
