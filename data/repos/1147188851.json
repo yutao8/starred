@@ -5,17 +5,17 @@
         "full_name": "thisnick\/agent-wechat",
         "name": "agent-wechat",
         "html_url": "https:\/\/github.com\/thisnick\/agent-wechat",
-        "language": "Rust",
+        "language": "HTML",
         "description": "agent-wechat 面向微信场景的代理接入与自动化，通常用于把 AI 模型或任务代理连接到微信消息流，实现消息收发、自动回复、群聊监听与指令触发等操作，适合搭建个人微信助手、轻量客服机器人以及以聊天为入口的自动化工作流。具体支持范围和接入方式以仓库文档为准。"
     },
     "summary": {
         "initial_stars": 800,
-        "current_stars": 5657,
-        "star_diff": 4857,
-        "growth_rate": 607.13,
+        "current_stars": 5746,
+        "star_diff": 4946,
+        "growth_rate": 618.25,
         "first_seen": "2026-12-26 18:00",
-        "last_seen": "2026-12-30 18:00",
-        "data_points_count": 17
+        "last_seen": "2026-12-31 00:00",
+        "data_points_count": 18
     },
     "history": [
         {
@@ -136,6 +136,13 @@
             "stars": 5657,
             "forks": 2263,
             "file": "data\/dist\/2026123018\/starList.public.json"
+        },
+        {
+            "date": "2026-12-31 00:00",
+            "timestamp": 1798646400,
+            "stars": 5746,
+            "forks": 2315,
+            "file": "data\/dist\/2026123100\/starList.public.json"
         }
     ]
 }

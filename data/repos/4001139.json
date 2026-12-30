@@ -5,17 +5,17 @@
         "full_name": "studyzy\/imewlconverter",
         "name": "imewlconverter",
         "html_url": "https:\/\/github.com\/studyzy\/imewlconverter",
-        "language": "C#",
+        "language": "Rust",
         "description": "用于在各类输入法之间转换词库文件，支持搜狗、QQ、微软、谷歌、百度等主流输入法的用户词库和细胞词库格式互转，也能处理常见的文本格式和部分加密格式。用户更换输入法时常因词库不兼容而丢失自造词和常用语，该工具可批量转换这些个性化词条，实现无缝迁移；同时适用于词库备份、格式整理和去重场景。工具开源免费，通常提供图形界面和命令行两种操作方式，适合个人用户和需要批量处理词库的开发者。"
     },
     "summary": {
         "initial_stars": 8675,
-        "current_stars": 10705,
-        "star_diff": 2030,
-        "growth_rate": 23.4,
+        "current_stars": 10706,
+        "star_diff": 2031,
+        "growth_rate": 23.41,
         "first_seen": "2025-06-24 15:00",
-        "last_seen": "2026-12-30 18:00",
-        "data_points_count": 551
+        "last_seen": "2026-12-31 00:00",
+        "data_points_count": 552
     },
     "history": [
         {
@@ -3874,6 +3874,13 @@
             "stars": 10705,
             "forks": 723,
             "file": "data\/dist\/2026123018\/starList.public.json"
+        },
+        {
+            "date": "2026-12-31 00:00",
+            "timestamp": 1798646400,
+            "stars": 10706,
+            "forks": 723,
+            "file": "data\/dist\/2026123100\/starList.public.json"
         }
     ]
 }
