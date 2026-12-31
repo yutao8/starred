@@ -12,7 +12,7 @@
 | 📦 **收录仓库总量** | **2,160+** 个 | 涵盖 AI/LLM、后端开发、系统工具、前端框架等多领域 |
 | 🌐 **覆盖编程语言** | **57** 种 | Python、TypeScript、Go、Rust、JavaScript、PHP 等 |
 | 🤖 **AI 中文解析** | **100%** 覆盖 | 大模型深度提炼核心定位、功能亮点与实战应用场景 |
-| 🕒 **最后更新时间** | **2026-12-31 12:00:25** | 自动同步最新 Star 列表与历史快照 |
+| 🕒 **最后更新时间** | **2026-12-31 18:00:21** | 自动同步最新 Star 列表与历史快照 |
 
 ---
 
@@ -21,7 +21,7 @@
 - [**🚀 趋势分析报告 (Markdown)**](data/trend.md) — 7天增量/增长率/综合热度等多维排行榜
 - [**📊 趋势排行可视化看板 (trend.html)**](trend.html) — 交互式趋势看板与历史快照浏览器
 - [**📈 单项目历史折线图 (history.html)**](history.html) — 基于 ECharts 的项目 Star & Fork 增长轨迹走势
-- [**📚 查看全量仓库清单 (ALL.md)**](data/dist/2026123112/ALL.md) — 完整仓库归档与离线索引
+- [**📚 查看全量仓库清单 (ALL.md)**](data/dist/2026123118/ALL.md) — 完整仓库归档与离线索引
 - [**📖 部署与配置文档 (DEPLOY.md)**](DEPLOY.md) — 本地运行与 GitHub Actions 自动化配置
 - [**🔌 History API 接口文档 (HISTORY_API.md)**](HISTORY_API.md) — 开放 JSON API 格式规范
 
@@ -34,30 +34,30 @@
 ### 1. 综合热度 Top 5
 | # | 仓库 | 语言 | 当前 ★ | 7天增量 | 增长率 | 核心简介 |
 |:-:|:---|:---:|-------:|-------:|-------:|:---|
-| 1 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | `HTML` | 5,790 | **+4,990** | +623.75% | agent-wechat 面向微信场景的代理接入与自动化，通常用于把 A… |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | `TypeScript` | 226,487 | **+17,038** | +8.1347% | 面向软件质量保障与自动化测试场景的开源项目，通常用于借助 AI 能力辅助… |
-| 3 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 118,615 | **+8,605** | +7.822% | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希… |
-| 4 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | `Python` | 24,639 | **+7,502** | +43.7766% | Horizon 是 Thysrael 发布在 GitHub 上的开源项目… |
-| 5 | [morluto/rea](https://github.com/morluto/rea) | `TypeScript` | 517,396 | **+8,306** | +1.6315% | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人… |
+| 1 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | `HTML` | 5,835 | **+5,035** | +629.375% | agent-wechat 面向微信场景的代理接入与自动化，通常用于把 A… |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | `TypeScript` | 227,340 | **+17,891** | +8.5419% | 面向软件质量保障与自动化测试场景的开源项目，通常用于借助 AI 能力辅助… |
+| 3 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `TypeScript` | 118,875 | **+8,620** | +7.8182% | pingdotgg/t3code 是 T3 Code 的源码仓库，面向希… |
+| 4 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | `Python` | 24,775 | **+7,638** | +44.5702% | Horizon 是 Thysrael 发布在 GitHub 上的开源项目… |
+| 5 | [morluto/rea](https://github.com/morluto/rea) | `TypeScript` | 517,792 | **+8,422** | +1.6534% | morluto/rea 目前可查的公开说明较为有限，从现有信息看更像个人… |
 
 ### 2. 增速黑马 Top 5（≥500 ★）
 | # | 仓库 | 语言 | 当前 ★ | 增长率 | 7天增量 | 日均新增 |
 |:-:|:---|:---:|-------:|-------:|-------:|-------:|
-| 1 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | `HTML` | 5,790 | **+623.75%** | +4,990 | +1050.53 ★/天 |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | `Python` | 24,639 | **+43.7766%** | +7,502 | +1250.33 ★/天 |
-| 3 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | `C++` | 4,386 | **+23.6538%** | +839 | +119.86 ★/天 |
-| 4 | [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | `Other` | 1,295 | **+17.7273%** | +195 | +27.86 ★/天 |
-| 5 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | `Other` | 33,166 | **+11.7716%** | +3,493 | +499 ★/天 |
+| 1 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | `HTML` | 5,835 | **+629.375%** | +5,035 | +1007 ★/天 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | `Python` | 24,775 | **+44.5702%** | +7,638 | +1222.08 ★/天 |
+| 3 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | `C++` | 4,409 | **+22.7108%** | +816 | +116.57 ★/天 |
+| 4 | [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | `Other` | 1,297 | **+16.4273%** | +183 | +26.14 ★/天 |
+| 5 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | `Other` | 33,491 | **+12.4614%** | +3,711 | +530.14 ★/天 |
 
 ### 3. 主流语言生态增长格局
 | # | 编程语言 | 收录仓库数 | Star 资产总量 | 7天总增量 | Fork 总增量 | 日均增/库 |
 |:-:|:---|-------:|-----------:|----------:|----------:|----------:|
-| 1 | **TypeScript** | 179 | 5,590,469 | **+54,965 ★** | +5,642 | +46.93 ★ |
-| 2 | **Python** | 164 | 4,663,940 | **+26,817 ★** | +3,555 | +24.57 ★ |
-| 3 | **Rust** | 37 | 1,826,652 | **+14,068 ★** | +1,527 | +54.31 ★ |
-| 4 | **JavaScript** | 172 | 2,615,126 | **+13,327 ★** | +2,675 | +11.23 ★ |
-| 5 | **Other** | 90 | 2,308,270 | **+8,374 ★** | +1,817 | +13.31 ★ |
-| 6 | **Go** | 99 | 2,114,600 | **+8,196 ★** | +1,184 | +11.81 ★ |
+| 1 | **TypeScript** | 179 | 5,639,534 | **+56,418 ★** | +5,878 | +48.32 ★ |
+| 2 | **Python** | 162 | 4,651,924 | **+26,961 ★** | +3,572 | +24.69 ★ |
+| 3 | **Rust** | 36 | 1,823,595 | **+14,188 ★** | +1,564 | +56.31 ★ |
+| 4 | **JavaScript** | 177 | 2,601,641 | **+13,419 ★** | +2,713 | +10.96 ★ |
+| 5 | **Other** | 94 | 2,318,896 | **+8,577 ★** | +1,851 | +13.03 ★ |
+| 6 | **Dart** | 11 | 322,424 | **+8,388 ★** | +376 | +162.91 ★ |
 
 ---
 
@@ -82,23 +82,23 @@
 
 | 编程语言 | 收录数量 | 完整分类列表 |
 | :--- | :---: | :--- |
-| **JavaScript** | 328 个仓库 | [查看全部 JavaScript 项目 →](data/dist/2026123112/LANG_JavaScript.md) |
-| **PHP** | 286 个仓库 | [查看全部 PHP 项目 →](data/dist/2026123112/LANG_PHP.md) |
-| **Python** | 269 个仓库 | [查看全部 Python 项目 →](data/dist/2026123112/LANG_Python.md) |
-| **TypeScript** | 239 个仓库 | [查看全部 TypeScript 项目 →](data/dist/2026123112/LANG_TypeScript.md) |
-| **NaN** | 175 个仓库 | [查看全部 NaN 项目 →](data/dist/2026123112/LANG_NaN.md) |
-| **Go** | 145 个仓库 | [查看全部 Go 项目 →](data/dist/2026123112/LANG_Go.md) |
-| **Shell** | 94 个仓库 | [查看全部 Shell 项目 →](data/dist/2026123112/LANG_Shell.md) |
-| **Java** | 79 个仓库 | [查看全部 Java 项目 →](data/dist/2026123112/LANG_Java.md) |
-| **C** | 74 个仓库 | [查看全部 C 项目 →](data/dist/2026123112/LANG_C.md) |
-| **C#** | 70 个仓库 | [查看全部 C# 项目 →](data/dist/2026123112/LANG_C_.md) |
-| **C++** | 66 个仓库 | [查看全部 C++ 项目 →](data/dist/2026123112/LANG_C__.md) |
-| **HTML** | 59 个仓库 | [查看全部 HTML 项目 →](data/dist/2026123112/LANG_HTML.md) |
-| **Rust** | 46 个仓库 | [查看全部 Rust 项目 →](data/dist/2026123112/LANG_Rust.md) |
-| **Vue** | 45 个仓库 | [查看全部 Vue 项目 →](data/dist/2026123112/LANG_Vue.md) |
-| **Kotlin** | 42 个仓库 | [查看全部 Kotlin 项目 →](data/dist/2026123112/LANG_Kotlin.md) |
+| **JavaScript** | 328 个仓库 | [查看全部 JavaScript 项目 →](data/dist/2026123118/LANG_JavaScript.md) |
+| **PHP** | 286 个仓库 | [查看全部 PHP 项目 →](data/dist/2026123118/LANG_PHP.md) |
+| **Python** | 269 个仓库 | [查看全部 Python 项目 →](data/dist/2026123118/LANG_Python.md) |
+| **TypeScript** | 239 个仓库 | [查看全部 TypeScript 项目 →](data/dist/2026123118/LANG_TypeScript.md) |
+| **NaN** | 175 个仓库 | [查看全部 NaN 项目 →](data/dist/2026123118/LANG_NaN.md) |
+| **Go** | 144 个仓库 | [查看全部 Go 项目 →](data/dist/2026123118/LANG_Go.md) |
+| **Shell** | 94 个仓库 | [查看全部 Shell 项目 →](data/dist/2026123118/LANG_Shell.md) |
+| **Java** | 80 个仓库 | [查看全部 Java 项目 →](data/dist/2026123118/LANG_Java.md) |
+| **C** | 74 个仓库 | [查看全部 C 项目 →](data/dist/2026123118/LANG_C.md) |
+| **C#** | 70 个仓库 | [查看全部 C# 项目 →](data/dist/2026123118/LANG_C_.md) |
+| **C++** | 66 个仓库 | [查看全部 C++ 项目 →](data/dist/2026123118/LANG_C__.md) |
+| **HTML** | 59 个仓库 | [查看全部 HTML 项目 →](data/dist/2026123118/LANG_HTML.md) |
+| **Rust** | 46 个仓库 | [查看全部 Rust 项目 →](data/dist/2026123118/LANG_Rust.md) |
+| **Vue** | 45 个仓库 | [查看全部 Vue 项目 →](data/dist/2026123118/LANG_Vue.md) |
+| **Kotlin** | 42 个仓库 | [查看全部 Kotlin 项目 →](data/dist/2026123118/LANG_Kotlin.md) |
 
-> 更多语言请查看 [**→ 所有仓库归档 (ALL.md)**](data/dist/2026123112/ALL.md)
+> 更多语言请查看 [**→ 所有仓库归档 (ALL.md)**](data/dist/2026123118/ALL.md)
 
 ---
 
@@ -106,25 +106,25 @@
 
 > 以下为知识库最新收录并完成 AI 解析的高价值开源项目：
 
-- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) ★18194 [`code-editor`] [`cross-platform`] [`dap`] [`database-client`] [`debugger`] [`desktop-app`] [`developer-tools`] [`git`] [`http-client`] [`ide`] [`intellij`] [`lsp`] [`rust`] [`tauri`] [`terminal`]  
+- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) ★18290 [`code-editor`] [`cross-platform`] [`dap`] [`database-client`] [`debugger`] [`desktop-app`] [`developer-tools`] [`git`] [`http-client`] [`ide`] [`intellij`] [`lsp`] [`rust`] [`tauri`] [`terminal`]  
   openidea 面向创意与想法的记录、整理与分享场景，主要用于把零散灵感集中沉淀，方便个人或团队后续梳理和迭代。它通常适合作为开源创意库或灵感池的起点，减少想法散落在笔记和沟通记录中造成的遗漏，也便于围绕主题补充、浏览和讨论。项目以开放、易用为取向，具体功能与使用方式以仓库说明为准。
-- [any-listen/any-listen](https://github.com/any-listen/any-listen) ★5722 [`any-listen`] [`music-player`] [`nas`]  
+- [any-listen/any-listen](https://github.com/any-listen/any-listen) ★5726 [`any-listen`] [`music-player`] [`nas`]  
   any-listen 面向在线音乐播放与多端收听场景，通常用于在浏览器或桌面端集中搜索、播放和管理音乐，适合希望拥有统一听歌入口、减少在多个平台间来回切换的用户。项目整体强调轻量与易用，一般不依赖特定商业服务，可用于个人部署、家庭或局域网内共享收听，也可作为跨平台音乐客户端方案的基础，供需要自行搭建与改造播放器的人参考。
 - [MineSunshineone/sms_forwarding](https://github.com/MineSunshineone/sms_forwarding) ★177  
   面向短信自动转发场景的工具，核心用途是把手机收到的短信转发到指定目标，便于在另一台设备或远程位置及时查看验证码、服务通知和重要消息，常见于备用机短信同步、通知集中管理及无人值守设备的消息提醒。具体部署方式、支持的转发通道和运行环境需以仓库说明为准，使用前应关注短信隐私与授权合规。
-- [Ikaleio/dubias](https://github.com/Ikaleio/dubias) ★9013  
+- [Ikaleio/dubias](https://github.com/Ikaleio/dubias) ★9078  
   Ikaleio/dubias 是个人开发者维护的小型开源仓库，从命名与仓库形态看更接近实验性工具或组件集合，而非成熟的通用框架，可能围绕偏置（bias）相关的数据处理、调试或评估等主题提供一些辅助实现，通常适合在个人项目、原型验证或学习研究中作为参考代码使用。由于仓库的公开描述与文档相对有限，具体功能边界和适用场景建议以 README 与源码为准；在引入前应先通读关键代码，确认依赖项、接口稳定性和维护活跃度，避免直接用于生产环境。
-- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) ★13442 [`ai-art`] [`character-design`] [`character-reference`] [`character-sheet`] [`chinese`] [`cloudflare-pages`] [`cloudflare-workers`] [`comfyui`] [`gallery`] [`gemini`] [`gpt-image`] [`i18n`] [`openai`] [`pose`] [`react`] [`reference-images`] [`static-site`] [`typescript`]  
+- [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) ★13550 [`ai-art`] [`character-design`] [`character-reference`] [`character-sheet`] [`chinese`] [`cloudflare-pages`] [`cloudflare-workers`] [`comfyui`] [`gallery`] [`gemini`] [`gpt-image`] [`i18n`] [`openai`] [`pose`] [`react`] [`reference-images`] [`static-site`] [`typescript`]  
   面向中文用户的 AI 姿势图库，收集并展示由 AI 生成的人体姿态示例图片，方便按姿势检索和浏览。通常用于绘画与插画的人体动态参考、3D 建模摆姿、AI 绘画提示词灵感，以及需要姿态范本的图像生成场景，帮助创作者快速找到可用作参考的姿势素材，减少自己拍摄或绘制参考图的工作量。具体目录结构与图片分类方式请以仓库实际内容为准。
 - [wangchao0708/TraceOne](https://github.com/wangchao0708/TraceOne) ★59 [`antigravity`] [`api-detection`] [`codex`] [`degradation-detection`] [`gemini`] [`model-tracing`]  
   TraceOne 目前缺少足够的公开说明，从仓库命名看，通常指向链路追踪、调用链分析或数据溯源一类的能力，可能用于在分布式系统中定位请求经过的环节、排查性能瓶颈与异常来源。由于尚无可靠的功能描述，其支持的技术栈、接入方式和具体适用场景需以仓库源码与文档为准。若在寻找轻量的追踪与可观测性实现，可先通读代码结构与示例，判断是否契合现有的采集、存储和查询流程。
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★86250 [`ai-agent`] [`android`] [`android-app`] [`coding-agent`] [`deepseek`] [`deepseek-harness`] [`dsh`] [`dsh-plugin`] [`dsh-tui`] [`flutter`] [`llm`]  
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★86669 [`ai-agent`] [`android`] [`android-app`] [`coding-agent`] [`deepseek`] [`deepseek-harness`] [`dsh`] [`dsh-plugin`] [`dsh-tui`] [`flutter`] [`llm`]  
   dsh-Go 是用 Go 语言实现的 dsh 相关项目，通常面向命令行或脚本调用场景，适合偏好 Go 生态、需要单二进制部署与跨平台运行的用户。仓库以 Go 源码为主，体量较小，倾向于对同名工具做 Go 语言改写或独立实现。由于公开描述有限，具体功能、子命令与配置方式需以仓库说明文档为准，使用前建议先阅读 README 并确认依赖与运行环境是否匹配现有工作流。
-- [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) ★25084 [`audio-generation`] [`cantonese`] [`chatbot`] [`chatgpt`] [`chinese`] [`cosyvoice`] [`cross-lingual`] [`english`] [`fine-grained`] [`fine-tuning`] [`gpt-4o`] [`japanese`] [`korean`] [`multi-lingual`] [`natural-language-generation`] [`python`] [`text-to-speech`] [`tts`] [`voice-cloning`]  
+- [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) ★25088 [`audio-generation`] [`cantonese`] [`chatbot`] [`chatgpt`] [`chinese`] [`cosyvoice`] [`cross-lingual`] [`english`] [`fine-grained`] [`fine-tuning`] [`gpt-4o`] [`japanese`] [`korean`] [`multi-lingual`] [`natural-language-generation`] [`python`] [`text-to-speech`] [`tts`] [`voice-cloning`]  
   CosyVoice 面向多语言语音合成与语音克隆场景，提供从文本到自然人声的开源方案，支持零样本音色克隆、跨语言音色迁移、情感与语速等风格控制，以及流式合成推理，适合构建语音助手、内容配音、有声读物和实时交互式语音应用。项目包含模型权重、推理示例与训练流程，通常结合文本大模型与声学模型完成端到端合成，可依据参考音频快速复刻说话人音色，也支持通过自然语言指令调节语气和表达。
-- [Hunlongyu/ZY-Player](https://github.com/Hunlongyu/ZY-Player) ★14500 [`electron`] [`electron-app`] [`electron-application`] [`player`] [`video`] [`vue`] [`zy-player`] [`zyplayer`]  
+- [Hunlongyu/ZY-Player](https://github.com/Hunlongyu/ZY-Player) ★14501 [`electron`] [`electron-app`] [`electron-application`] [`player`] [`video`] [`vue`] [`zy-player`] [`zyplayer`]  
   ZY-Player 是面向桌面端的跨平台视频播放器，基于 Electron 与 Vue 构建，可在 Windows、macOS 和 Linux 上运行。它既支持播放本地视频文件，也支持接入自定义影视源进行在线搜索与聚合播放，并提供倍速播放、弹幕、播放历史、截图和快捷键等常用功能。适合希望在一个客户端中统一管理和观看本地及在线影视内容的用户，界面简洁、上手门槛较低。其核心价值在于把分散的资源入口整合到单一播放器中，减少在多个网页或工具之间切换的成本。
-- [huynhsontung/Screenbox](https://github.com/huynhsontung/Screenbox) ★4933 [`csharp`] [`dotnet`] [`media-player`] [`multimedia`] [`player`] [`uwp`] [`vlc`]  
+- [huynhsontung/Screenbox](https://github.com/huynhsontung/Screenbox) ★4936 [`csharp`] [`dotnet`] [`media-player`] [`multimedia`] [`player`] [`uwp`] [`vlc`]  
   Screenbox 是面向 Windows 的现代开源媒体播放器，基于 LibVLC 播放内核与 WinUI 界面构建，可流畅播放本地常见音视频格式，并支持字幕、播放列表、倍速控制、键盘快捷键与触摸手势等操作。界面简洁、响应迅速，通常适合希望获得比传统播放器更现代体验的 Windows 10/11 用户，也可作为 VLC 的轻量替代方案用于日常影音播放与本地媒体管理。
 
 ---

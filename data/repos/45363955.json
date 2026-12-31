@@ -5,17 +5,17 @@
         "full_name": "lionsoul2014\/ip2region",
         "name": "ip2region",
         "html_url": "https:\/\/github.com\/lionsoul2014\/ip2region",
-        "language": "Go",
+        "language": "Java",
         "description": "面向开发者的离线IP地址定位库，通过内置的二进制数据文件实现毫秒级归属地查询，覆盖全球网络运营商和行政区划信息。特别适合需要高并发、低延迟的日志分析、用户画像、反欺诈风控等场景，支持Java、Python、PHP等多种语言接入，同时提供标准化的查询接口和自定义数据更新能力。不依赖外部API，兼顾隐私与稳定性，通常用于替代在线IP定位服务。"
     },
     "summary": {
         "initial_stars": 17916,
-        "current_stars": 20113,
-        "star_diff": 2197,
-        "growth_rate": 12.26,
+        "current_stars": 20114,
+        "star_diff": 2198,
+        "growth_rate": 12.27,
         "first_seen": "2025-06-24 15:00",
-        "last_seen": "2026-12-31 12:00",
-        "data_points_count": 589
+        "last_seen": "2026-12-31 18:00",
+        "data_points_count": 590
     },
     "history": [
         {
@@ -4140,6 +4140,13 @@
             "stars": 20113,
             "forks": 3122,
             "file": "data\/dist\/2026123112\/starList.public.json"
+        },
+        {
+            "date": "2026-12-31 18:00",
+            "timestamp": 1798711200,
+            "stars": 20114,
+            "forks": 3123,
+            "file": "data\/dist\/2026123118\/starList.public.json"
         }
     ]
 }

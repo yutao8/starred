@@ -14,8 +14,8 @@
         "star_diff": 255,
         "growth_rate": 5,
         "first_seen": "2025-06-24 15:00",
-        "last_seen": "2026-12-30 18:00",
-        "data_points_count": 248
+        "last_seen": "2026-12-31 18:00",
+        "data_points_count": 249
     },
     "history": [
         {
@@ -1753,6 +1753,13 @@
             "stars": 5351,
             "forks": 885,
             "file": "data\/dist\/2026123018\/starList.public.json"
+        },
+        {
+            "date": "2026-12-31 18:00",
+            "timestamp": 1798711200,
+            "stars": 5351,
+            "forks": 886,
+            "file": "data\/dist\/2026123118\/starList.public.json"
         }
     ]
 }
