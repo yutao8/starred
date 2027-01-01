@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2027-01-01 18:00:17",
+    "updated_at": "2027-01-02 00:00:19",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -888,7 +888,8 @@
         "2027010100": true,
         "2027010106": true,
         "2027010112": true,
-        "2027010118": true
+        "2027010118": true,
+        "2027010200": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -7528,7 +7529,8 @@
         "922438220": 922438220,
         "l0ng-ai\/openidea": 1428347546,
         "openidea": 1428347546,
-        "1428347546": 1428347546
+        "1428347546": 1428347546,
+        "barracudagouda\/san-francisco-pro-fonts": 110729559
     },
     "repos_meta": {
         "13491895": {
@@ -10563,7 +10565,7 @@
         },
         "110729559": {
             "id": 110729559,
-            "full_name": "sahibjotsaggu\/San-Francisco-Pro-Fonts",
+            "full_name": "barracudagouda\/San-Francisco-Pro-Fonts",
             "file": "data\/repos\/110729559.json"
         },
         "19064619": {
@@ -18552,5 +18554,5 @@
             "file": "data\/repos\/1428347546.json"
         }
     },
-    "snapshot_count": 887
+    "snapshot_count": 888
 }
